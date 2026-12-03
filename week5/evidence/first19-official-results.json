@@ -1,0 +1,991 @@
+{
+  "judge": {
+    "image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  },
+  "manifest_sha256": "912db686e5b999814de5ca201542b5b703f6923acf2b6426d8829c534c67e9c3",
+  "started": "2026-12-03T10:10:39.575513+00:00",
+  "remaining67_sha256": "2e176221ff83bcd02813f03c6c9e3e3bb542cb70ba31bffbe5fc967d7fc01ba0",
+  "cases": [
+    {
+      "id": "abc319_c",
+      "source": "test-first-chunk.jsonl",
+      "sha256": "1ab7b30949712d4c29d1b9f8964ca547ba0fabf997041bbfc6ecd427085ade06",
+      "difficulty": "medium",
+      "platform": "atcoder",
+      "public_groups": 3,
+      "function": null,
+      "case_id": 1,
+      "program_sha256": {
+        "baseline": "5dc417375d81502b7dc52483f5a08e03534a56ecaed8690cbb4fe29cece5ee0a",
+        "revision": "9abd7ec58a09df90eff14df45f9eed017930629d29e2a193b50946688018fbd8"
+      },
+      "case_definition_sha256": "1b9fba55ae356ba27746b316c502f1eec5534e87ab3d9ef19e82f839a4792542",
+      "previous_fixed_input": {
+        "source": "原题公开样例或独立手算反例",
+        "baseline": "0.6666666666666666",
+        "expected": "0.666666666666666666666666666667"
+      },
+      "revision": {
+        "task_id": "abc319_c",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 15,
+        "groups_evaluated": 15,
+        "groups_available": 15,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "9abd7ec58a09df90eff14df45f9eed017930629d29e2a193b50946688018fbd8",
+        "dataset_sha256": "1ab7b30949712d4c29d1b9f8964ca547ba0fabf997041bbfc6ecd427085ade06",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "baseline": {
+        "task_id": "abc319_c",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 0,
+        "groups_evaluated": 1,
+        "groups_available": 15,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "5dc417375d81502b7dc52483f5a08e03534a56ecaed8690cbb4fe29cece5ee0a",
+        "dataset_sha256": "1ab7b30949712d4c29d1b9f8964ca547ba0fabf997041bbfc6ecd427085ade06",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "abc324_f",
+      "source": "test-first-chunk.jsonl",
+      "sha256": "bbd0d9988248aa2f7c59552768211e294b345dff64b7863b0c5b1eb7c422826a",
+      "difficulty": "hard",
+      "platform": "atcoder",
+      "public_groups": 3,
+      "function": null,
+      "case_id": 2,
+      "program_sha256": {
+        "baseline": "9d76fae26a729f481ae8e64ce6eb84bf37482cf12db3468664dd8de52a01f155",
+        "revision": "afc4843dfbe4495299da27c3a7fb1af4aefa43d389466aa0f745051f4088cff9"
+      },
+      "case_definition_sha256": "2623b233b2298d5e6e2cd31ef8f91e10d3ca47680dea5592095366868fef55e2",
+      "previous_fixed_input": {
+        "source": "原题公开样例或独立手算反例",
+        "baseline": "2.6666666666666670",
+        "expected": "2.6666666666666667"
+      },
+      "revision": {
+        "task_id": "abc324_f",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 15,
+        "groups_evaluated": 15,
+        "groups_available": 15,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "afc4843dfbe4495299da27c3a7fb1af4aefa43d389466aa0f745051f4088cff9",
+        "dataset_sha256": "bbd0d9988248aa2f7c59552768211e294b345dff64b7863b0c5b1eb7c422826a",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "baseline": {
+        "task_id": "abc324_f",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 6,
+        "groups_evaluated": 7,
+        "groups_available": 15,
+        "error_code": -3,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "9d76fae26a729f481ae8e64ce6eb84bf37482cf12db3468664dd8de52a01f155",
+        "dataset_sha256": "bbd0d9988248aa2f7c59552768211e294b345dff64b7863b0c5b1eb7c422826a",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "arc184_c",
+      "source": "evoagentbench-six-new-failures",
+      "sha256": "a2153a6388c4ea1f68128f6759ada95d3d86c3364fb1efaaac01266620b56ffd",
+      "difficulty": "hard",
+      "platform": "atcoder",
+      "public_groups": 2,
+      "function": null,
+      "case_id": 3,
+      "program_sha256": {
+        "baseline": "41189b2e4e22101d705778b469e22e0b0267ecca6093c558362fc36f84e95c7c",
+        "revision": "43771ef8153f37357319ac9ef93a0a9abcbaa5d1ac5b68fcced7cd4b23cb1e1d"
+      },
+      "case_definition_sha256": "c6fe685e9d4f06d63a8510bffd253b1d43dced28dbb8b23b0b4bd89b94e65b60",
+      "previous_fixed_input": {
+        "source": "原题公开样例或独立手算反例",
+        "baseline": "5",
+        "expected": "4"
+      },
+      "baseline": {
+        "task_id": "arc184_c",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 1,
+        "groups_evaluated": 2,
+        "groups_available": 42,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "41189b2e4e22101d705778b469e22e0b0267ecca6093c558362fc36f84e95c7c",
+        "dataset_sha256": "a2153a6388c4ea1f68128f6759ada95d3d86c3364fb1efaaac01266620b56ffd",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "arc184_c",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 42,
+        "groups_evaluated": 42,
+        "groups_available": 42,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "43771ef8153f37357319ac9ef93a0a9abcbaa5d1ac5b68fcced7cd4b23cb1e1d",
+        "dataset_sha256": "a2153a6388c4ea1f68128f6759ada95d3d86c3364fb1efaaac01266620b56ffd",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "abc376_g",
+      "source": "evoagentbench-six-new-failures",
+      "sha256": "2706d2b64654550a46fb243d05c3aaac82cd5e23929763220da6e0db369c54b5",
+      "difficulty": "hard",
+      "platform": "atcoder",
+      "public_groups": 1,
+      "function": null,
+      "case_id": 4,
+      "program_sha256": {
+        "baseline": "fb46f9c677e9fdadbacb2173883f32f61d6315d4ed854e3eca799cd46a508d41",
+        "revision": "341ff621311f97e12b96b728c2d68109ce802bd1678375d7005f741689bab52a"
+      },
+      "case_definition_sha256": "69e4d02ac355b296da6c62d3c4dfc83da0ac8b05e0cd21d4706319736b0a3bb1",
+      "previous_fixed_input": {
+        "source": "原题公开样例或独立手算反例",
+        "baseline": "83187032",
+        "expected": "582309208"
+      },
+      "baseline": {
+        "task_id": "abc376_g",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 1,
+        "groups_evaluated": 2,
+        "groups_available": 39,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "fb46f9c677e9fdadbacb2173883f32f61d6315d4ed854e3eca799cd46a508d41",
+        "dataset_sha256": "2706d2b64654550a46fb243d05c3aaac82cd5e23929763220da6e0db369c54b5",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "abc376_g",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 39,
+        "groups_evaluated": 39,
+        "groups_available": 39,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "341ff621311f97e12b96b728c2d68109ce802bd1678375d7005f741689bab52a",
+        "dataset_sha256": "2706d2b64654550a46fb243d05c3aaac82cd5e23929763220da6e0db369c54b5",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "arc186_c",
+      "source": "evoagentbench-six-new-failures",
+      "sha256": "8602243cc5f55756d4b0c1848a3c6f375ab2470ec456469d5c12b8fee00b93af",
+      "difficulty": "hard",
+      "platform": "atcoder",
+      "public_groups": 1,
+      "function": null,
+      "case_id": 5,
+      "program_sha256": {
+        "baseline": "c552f961cc3bc609fe70ac322a3bfe1a3d0f92483a7cc0b5f092128a500db4a8",
+        "revision": "3f2707fa392a84159acf5a7ffc343d475e3bcde130715fe0c4ad4a063c1c4394"
+      },
+      "case_definition_sha256": "1aa001d7fc9502a33667f6fd6c32788fe916862f4fa3df042abd177ca6aef0ca",
+      "previous_fixed_input": {
+        "source": "原题公开样例或独立手算反例",
+        "baseline": "1",
+        "expected": "0"
+      },
+      "baseline": {
+        "task_id": "arc186_c",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 1,
+        "groups_evaluated": 2,
+        "groups_available": 2,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "c552f961cc3bc609fe70ac322a3bfe1a3d0f92483a7cc0b5f092128a500db4a8",
+        "dataset_sha256": "8602243cc5f55756d4b0c1848a3c6f375ab2470ec456469d5c12b8fee00b93af",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "arc186_c",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 2,
+        "groups_evaluated": 2,
+        "groups_available": 2,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "3f2707fa392a84159acf5a7ffc343d475e3bcde130715fe0c4ad4a063c1c4394",
+        "dataset_sha256": "8602243cc5f55756d4b0c1848a3c6f375ab2470ec456469d5c12b8fee00b93af",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "arc186_d",
+      "source": "evoagentbench-six-new-failures",
+      "sha256": "75f6d79a273e8159f260872f1750226cd7efb5e3202adb7a6ae027edc92a9e76",
+      "difficulty": "hard",
+      "platform": "atcoder",
+      "public_groups": 4,
+      "function": null,
+      "case_id": 6,
+      "program_sha256": {
+        "baseline": "f352e84f880e0662912f1c350b560b0fd826efe270367d3f254014477c902746",
+        "revision": "4012677c180b8166f5e1da75c3d744e8f5e20736a4c0e041dc9be25f0505ce62"
+      },
+      "case_definition_sha256": "9d7c2bc66fd628893aeb90816bc41639bbda7d4dd6186bb881fd717324edcbeb",
+      "previous_fixed_input": {
+        "source": "原题公开样例或独立手算反例",
+        "baseline": "3",
+        "expected": "2"
+      },
+      "baseline": {
+        "task_id": "arc186_d",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 36,
+        "groups_evaluated": 37,
+        "groups_available": 44,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "f352e84f880e0662912f1c350b560b0fd826efe270367d3f254014477c902746",
+        "dataset_sha256": "75f6d79a273e8159f260872f1750226cd7efb5e3202adb7a6ae027edc92a9e76",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "arc186_d",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 44,
+        "groups_evaluated": 44,
+        "groups_available": 44,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "4012677c180b8166f5e1da75c3d744e8f5e20736a4c0e041dc9be25f0505ce62",
+        "dataset_sha256": "75f6d79a273e8159f260872f1750226cd7efb5e3202adb7a6ae027edc92a9e76",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "arc186_e",
+      "source": "evoagentbench-six-new-failures",
+      "sha256": "a9ffc3784f7309022712486cf55286530ed27b4eea030440fbe9f7455eb0e0ad",
+      "difficulty": "hard",
+      "platform": "atcoder",
+      "public_groups": 4,
+      "function": null,
+      "case_id": 7,
+      "program_sha256": {
+        "baseline": "ed0cabf032588d361ed1edb667c667fde1dc510c7eb779833b427068be8ca6e5",
+        "revision": "1a7b704a7504ff4e152f724db522b0e27b58da0ffd446e7e9d615b24cad3cba3"
+      },
+      "case_definition_sha256": "1a8ac84c36fda6edcd36fb5d094c994dd086885c1acb993b523454c530d5fd66",
+      "previous_fixed_input": {
+        "source": "原题公开样例或独立手算反例",
+        "baseline": "912271155",
+        "expected": "417833302"
+      },
+      "baseline": {
+        "task_id": "arc186_e",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 1,
+        "groups_evaluated": 2,
+        "groups_available": 44,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "ed0cabf032588d361ed1edb667c667fde1dc510c7eb779833b427068be8ca6e5",
+        "dataset_sha256": "a9ffc3784f7309022712486cf55286530ed27b4eea030440fbe9f7455eb0e0ad",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "arc186_e",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 44,
+        "groups_evaluated": 44,
+        "groups_available": 44,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "1a7b704a7504ff4e152f724db522b0e27b58da0ffd446e7e9d615b24cad3cba3",
+        "dataset_sha256": "a9ffc3784f7309022712486cf55286530ed27b4eea030440fbe9f7455eb0e0ad",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "arc188_d",
+      "source": "evoagentbench-six-new-failures",
+      "sha256": "cb5c12bc620cb0b96400456e13d266e8a5b6c7008abc32f8228e4964ef73987b",
+      "difficulty": "hard",
+      "platform": "atcoder",
+      "public_groups": 2,
+      "function": null,
+      "case_id": 8,
+      "program_sha256": {
+        "baseline": "4b14a56b176ee8243daf5a9599e686fcd19a4ba83df6dda0d499c461e83d77fc",
+        "revision": "99d279f3fa9b76b6b80a68f6106b1d1ccf63a85b9f16484d2688dda7293b5b19"
+      },
+      "case_definition_sha256": "538fa1a16424b652671c63b3f5d3db02df2aca8f4a13757939154a42b4aa965e",
+      "previous_fixed_input": {
+        "source": "原题公开样例或独立手算反例",
+        "baseline": "231709392",
+        "expected": "758094847"
+      },
+      "baseline": {
+        "task_id": "arc188_d",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 1,
+        "groups_evaluated": 2,
+        "groups_available": 42,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "4b14a56b176ee8243daf5a9599e686fcd19a4ba83df6dda0d499c461e83d77fc",
+        "dataset_sha256": "cb5c12bc620cb0b96400456e13d266e8a5b6c7008abc32f8228e4964ef73987b",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "arc188_d",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 42,
+        "groups_evaluated": 42,
+        "groups_available": 42,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "99d279f3fa9b76b6b80a68f6106b1d1ccf63a85b9f16484d2688dda7293b5b19",
+        "dataset_sha256": "cb5c12bc620cb0b96400456e13d266e8a5b6c7008abc32f8228e4964ef73987b",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "3638",
+      "source": "previously frozen upstream row",
+      "sha256": "e706b68d2d5af5a2d39e4bc12156094b958a0e7933f813d77427016f3935d8dc",
+      "difficulty": "hard",
+      "platform": "leetcode",
+      "public_groups": 3,
+      "function": "makeStringGood",
+      "case_id": 9,
+      "program_sha256": {
+        "baseline": "38be6defd2e2458a6788c1efdd2fe4f3b13e87fdc61d56d4fec46835994af977",
+        "revision": "b1b51b1c026e6199063623bef556a8fdc1d41637e1a347ad4806aa63059b39c2"
+      },
+      "case_definition_sha256": "53a5e995ca7b5436d3734f19994cba518b3b939efa0e169e07643f0bece1d60a",
+      "previous_fixed_input": {
+        "source": "原题公开样例或独立手算反例",
+        "baseline": "2",
+        "expected": "1"
+      },
+      "baseline": {
+        "task_id": "3638",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 5,
+        "groups_evaluated": 6,
+        "groups_available": 43,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "38be6defd2e2458a6788c1efdd2fe4f3b13e87fdc61d56d4fec46835994af977",
+        "dataset_sha256": "e706b68d2d5af5a2d39e4bc12156094b958a0e7933f813d77427016f3935d8dc",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "3638",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 43,
+        "groups_evaluated": 43,
+        "groups_available": 43,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "b1b51b1c026e6199063623bef556a8fdc1d41637e1a347ad4806aa63059b39c2",
+        "dataset_sha256": "e706b68d2d5af5a2d39e4bc12156094b958a0e7933f813d77427016f3935d8dc",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "arc195_d",
+      "source": "previously frozen upstream row",
+      "sha256": "d3d6af3b1cf9cb10b3e12b5719cc8c3932e10904e1b3aeee132231feea00241c",
+      "difficulty": "hard",
+      "platform": "atcoder",
+      "public_groups": 1,
+      "function": null,
+      "case_id": 10,
+      "program_sha256": {
+        "baseline": "3e37c2f66a721958509b21d6f820012866186cbc89850212437104567519cf1f",
+        "revision": "2ff84a075a845b396e8fa1b000819472f85ba399f2b85ada17e95655deb3d611"
+      },
+      "case_definition_sha256": "117f4db04d6e19cd95fbcb34dd6642506a5db057d1bc494b6177c52748e3d05b",
+      "previous_fixed_input": {
+        "source": "原题公开样例或独立手算反例",
+        "baseline": "2",
+        "expected": "3"
+      },
+      "baseline": {
+        "task_id": "arc195_d",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 1,
+        "groups_evaluated": 2,
+        "groups_available": 2,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "3e37c2f66a721958509b21d6f820012866186cbc89850212437104567519cf1f",
+        "dataset_sha256": "d3d6af3b1cf9cb10b3e12b5719cc8c3932e10904e1b3aeee132231feea00241c",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "arc195_d",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 2,
+        "groups_evaluated": 2,
+        "groups_available": 2,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "2ff84a075a845b396e8fa1b000819472f85ba399f2b85ada17e95655deb3d611",
+        "dataset_sha256": "d3d6af3b1cf9cb10b3e12b5719cc8c3932e10904e1b3aeee132231feea00241c",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "abc320_c",
+      "source": "heldout-9",
+      "sha256": "f6466fdf5e55c126d716928100106f1521eb7d8e723f6ced2090b211a576f18b",
+      "difficulty": "medium",
+      "platform": "atcoder",
+      "public_groups": 3,
+      "function": null,
+      "case_id": 11,
+      "program_sha256": {
+        "baseline": "c239c0501f3ac7fd76bf815a505cd046b96e6ec3427373c86a2d9d44519eaaf8",
+        "revision": "bca662dc2be1b2822827700fe74ccb4c094cc6f4c84f3235919d4c7e0387bb11"
+      },
+      "case_definition_sha256": "20f43388ceb73770a9704bb91613bbd017ab959235437f18aba8d1644d13a134",
+      "previous_fixed_input": {
+        "source": "历史独立反例",
+        "baseline": "0",
+        "expected": "2"
+      },
+      "baseline": {
+        "task_id": "abc320_c",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 1,
+        "groups_evaluated": 2,
+        "groups_available": 15,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "c239c0501f3ac7fd76bf815a505cd046b96e6ec3427373c86a2d9d44519eaaf8",
+        "dataset_sha256": "f6466fdf5e55c126d716928100106f1521eb7d8e723f6ced2090b211a576f18b",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "abc320_c",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 15,
+        "groups_evaluated": 15,
+        "groups_available": 15,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "bca662dc2be1b2822827700fe74ccb4c094cc6f4c84f3235919d4c7e0387bb11",
+        "dataset_sha256": "f6466fdf5e55c126d716928100106f1521eb7d8e723f6ced2090b211a576f18b",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "abc335_c",
+      "source": "evoagentbench-4-2",
+      "sha256": "bad680e2bcd59e385064badcf3a1375194fac6992a4458cb509940e7e510ee50",
+      "difficulty": "medium",
+      "platform": "atcoder",
+      "public_groups": 1,
+      "function": null,
+      "case_id": 12,
+      "program_sha256": {
+        "baseline": "9a5fb09b3a250982840d61c1bd86a8de0beeb3d4d413222c00498842ed54dab4",
+        "revision": "de48fdcced0b07f6eb29fdf190596e5c785ee85b5ab50cf5c895b928af970634"
+      },
+      "case_definition_sha256": "8077e88b75d417f9b1b711841eafddf67c5a4544152238ce1c97c4753f0d43cd",
+      "previous_fixed_input": {
+        "source": "历史独立反例",
+        "baseline": "3 0",
+        "expected": "2 0"
+      },
+      "baseline": {
+        "task_id": "abc335_c",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 0,
+        "groups_evaluated": 1,
+        "groups_available": 13,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "9a5fb09b3a250982840d61c1bd86a8de0beeb3d4d413222c00498842ed54dab4",
+        "dataset_sha256": "bad680e2bcd59e385064badcf3a1375194fac6992a4458cb509940e7e510ee50",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "abc335_c",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 13,
+        "groups_evaluated": 13,
+        "groups_available": 13,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "de48fdcced0b07f6eb29fdf190596e5c785ee85b5ab50cf5c895b928af970634",
+        "dataset_sha256": "bad680e2bcd59e385064badcf3a1375194fac6992a4458cb509940e7e510ee50",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "abc374_d",
+      "source": "previously frozen upstream row",
+      "sha256": "23d99df784e83ad38f3358a9b98594dd330dbf3f3b72ba7878eee0453a9ff62b",
+      "difficulty": "medium",
+      "platform": "atcoder",
+      "public_groups": 4,
+      "function": null,
+      "case_id": 13,
+      "program_sha256": {
+        "baseline": "c4d8fae816d1748ea9894f78b94206f652ea45c3e8a2185b5e74da4864eda119",
+        "revision": "d411c5fca07f6a10656d1168a8057e22fa0f5a765c304bf1647a8fb7fce5707d"
+      },
+      "case_definition_sha256": "5dbbe2aba5316886c648dd6d9891e60043171898ad24ecc3919e83d5e6773ee4",
+      "previous_fixed_input": {
+        "source": "历史公开样例",
+        "baseline": "6.44317475868633771086",
+        "expected": "6.44317475868633722080"
+      },
+      "baseline": {
+        "task_id": "abc374_d",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 0,
+        "groups_evaluated": 1,
+        "groups_available": 44,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "c4d8fae816d1748ea9894f78b94206f652ea45c3e8a2185b5e74da4864eda119",
+        "dataset_sha256": "23d99df784e83ad38f3358a9b98594dd330dbf3f3b72ba7878eee0453a9ff62b",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "abc374_d",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 44,
+        "groups_evaluated": 44,
+        "groups_available": 44,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "d411c5fca07f6a10656d1168a8057e22fa0f5a765c304bf1647a8fb7fce5707d",
+        "dataset_sha256": "23d99df784e83ad38f3358a9b98594dd330dbf3f3b72ba7878eee0453a9ff62b",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "abc400_g",
+      "source": "previously frozen upstream row",
+      "sha256": "79ee6ef656a18e2d4b35e4e6fe1f8ef23c69427e091c52269c4c52f577875ec2",
+      "difficulty": "hard",
+      "platform": "atcoder",
+      "public_groups": 2,
+      "function": null,
+      "case_id": 14,
+      "program_sha256": {
+        "baseline": "3d2d274cee3df3742c35674c8e550a5faf86f3a65160b56a575450b8d59a5d2d",
+        "revision": "419b72814cb0b6ca5ac00c04cbfe766e615abf3f142eb7f9b7e3429389dcbc13"
+      },
+      "case_definition_sha256": "afd463368345125985807a69c71be11db1f48693101c1982037fa082a56dc8ff",
+      "previous_fixed_input": {
+        "source": "历史独立反例",
+        "baseline": "9",
+        "expected": "10"
+      },
+      "baseline": {
+        "task_id": "abc400_g",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 2,
+        "groups_evaluated": 3,
+        "groups_available": 6,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "3d2d274cee3df3742c35674c8e550a5faf86f3a65160b56a575450b8d59a5d2d",
+        "dataset_sha256": "79ee6ef656a18e2d4b35e4e6fe1f8ef23c69427e091c52269c4c52f577875ec2",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "abc400_g",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 6,
+        "groups_evaluated": 6,
+        "groups_available": 6,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "419b72814cb0b6ca5ac00c04cbfe766e615abf3f142eb7f9b7e3429389dcbc13",
+        "dataset_sha256": "79ee6ef656a18e2d4b35e4e6fe1f8ef23c69427e091c52269c4c52f577875ec2",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "abc327_e",
+      "source": "heldout-9",
+      "sha256": "21e0a88a6d5cce82f12ff0e60564353b5879b20c9237ca916079986551d78f76",
+      "difficulty": "hard",
+      "platform": "atcoder",
+      "public_groups": 3,
+      "function": null,
+      "case_id": 15,
+      "program_sha256": {
+        "baseline": "fcae4dfee6bb496a15f22d1043f2f3d9fca8714a0370fd0c12558af04142759c",
+        "revision": "1c3bdf01347d45dd8e9f857da9184aaa8fe4e175b12f9574691971f3c5caf0c5"
+      },
+      "case_definition_sha256": "01b5778fab52af26b0e1c5811f787ee798e6ebb7cedd825c947a8d534fa8a2d6",
+      "previous_fixed_input": {
+        "source": "历史公开样例",
+        "baseline": "256.73502047088016",
+        "expected": "256.735020470879931"
+      },
+      "baseline": {
+        "task_id": "abc327_e",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 0,
+        "groups_evaluated": 1,
+        "groups_available": 15,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "fcae4dfee6bb496a15f22d1043f2f3d9fca8714a0370fd0c12558af04142759c",
+        "dataset_sha256": "21e0a88a6d5cce82f12ff0e60564353b5879b20c9237ca916079986551d78f76",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "abc327_e",
+        "stage": "revision",
+        "status": "failed",
+        "passed": 8,
+        "groups_evaluated": 9,
+        "groups_available": 15,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "1c3bdf01347d45dd8e9f857da9184aaa8fe4e175b12f9574691971f3c5caf0c5",
+        "dataset_sha256": "21e0a88a6d5cce82f12ff0e60564353b5879b20c9237ca916079986551d78f76",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "abc350_e",
+      "source": "heldout-9",
+      "sha256": "dadbfed87266898d11021f8e60dd355cda67e272138708e918204bcb1ae8a5dd",
+      "difficulty": "hard",
+      "platform": "atcoder",
+      "public_groups": 3,
+      "function": null,
+      "case_id": 16,
+      "program_sha256": {
+        "baseline": "500634144efaafefbadccfaaca40de1ffbecc8c9216eb6ed09e212b3f9a5c18b",
+        "revision": "035748dd64d63edf0f364ca1d3ffb7ecec78a7c7ecc97f8a189562f91edaaf4a"
+      },
+      "case_definition_sha256": "a781d1255624c9e781ece319542d3b84e550078cdf37c8e15e75393a8aa65208",
+      "previous_fixed_input": {
+        "source": "历史公开样例",
+        "baseline": "6418410657.740838050842285",
+        "expected": "6418410657.7408381"
+      },
+      "baseline": {
+        "task_id": "abc350_e",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 2,
+        "groups_evaluated": 3,
+        "groups_available": 23,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "500634144efaafefbadccfaaca40de1ffbecc8c9216eb6ed09e212b3f9a5c18b",
+        "dataset_sha256": "dadbfed87266898d11021f8e60dd355cda67e272138708e918204bcb1ae8a5dd",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "abc350_e",
+        "stage": "revision",
+        "status": "failed",
+        "passed": 5,
+        "groups_evaluated": 6,
+        "groups_available": 23,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "035748dd64d63edf0f364ca1d3ffb7ecec78a7c7ecc97f8a189562f91edaaf4a",
+        "dataset_sha256": "dadbfed87266898d11021f8e60dd355cda67e272138708e918204bcb1ae8a5dd",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "abc382_g",
+      "source": "evoagentbench-six-new-failures",
+      "sha256": "5b8ba18c94ba7534fc1bd8efd9e5fcee0b73308cbc51772b827a4977101aa751",
+      "difficulty": "hard",
+      "platform": "atcoder",
+      "public_groups": 1,
+      "function": null,
+      "case_id": 17,
+      "program_sha256": {
+        "baseline": "953fe8273524c14f15c970230299c6c31a63b7f4717a9623f5786c35d9598df7",
+        "revision": "88eabfcddec90c220f9e91f195370516b52a9359650cb53e3cbce7c6f94a30a7"
+      },
+      "case_definition_sha256": "22be3b3708cdf122f97b585db1801ea760a4e0e0125cd1a78278b587aa7a3b7d",
+      "previous_fixed_input": {
+        "source": "历史独立邻接反例",
+        "baseline": "2",
+        "expected": "1"
+      },
+      "baseline": {
+        "task_id": "abc382_g",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 1,
+        "groups_evaluated": 2,
+        "groups_available": 2,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "953fe8273524c14f15c970230299c6c31a63b7f4717a9623f5786c35d9598df7",
+        "dataset_sha256": "5b8ba18c94ba7534fc1bd8efd9e5fcee0b73308cbc51772b827a4977101aa751",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "abc382_g",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 2,
+        "groups_evaluated": 2,
+        "groups_available": 2,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "88eabfcddec90c220f9e91f195370516b52a9359650cb53e3cbce7c6f94a30a7",
+        "dataset_sha256": "5b8ba18c94ba7534fc1bd8efd9e5fcee0b73308cbc51772b827a4977101aa751",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "3687",
+      "source": "previously frozen upstream row",
+      "sha256": "8ba490f2dff079c1e5a2576cc93e589ae4a31e7a3ce5d077e59505bc76048fc8",
+      "difficulty": "hard",
+      "platform": "leetcode",
+      "public_groups": 2,
+      "function": "longestSpecialPath",
+      "case_id": 18,
+      "program_sha256": {
+        "baseline": "b06fdfe1c20f346e1c5eea9bf966c0ef0d1077da888c9bbeb4fac8e069ae13e8",
+        "revision": "ed97c95ba7d7a97af0161faa574e306ccb6f03cc23d40d017385795029ed25b8"
+      },
+      "case_definition_sha256": "7c6796111a845f812c00cbadca445da770fb78d91d6f3a43887faa4508151512",
+      "previous_fixed_input": {
+        "source": "历史独立树路径反例",
+        "baseline": "[3, 4]",
+        "expected": "[2, 3]"
+      },
+      "revision": {
+        "task_id": "3687",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 42,
+        "groups_evaluated": 42,
+        "groups_available": 42,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "ed97c95ba7d7a97af0161faa574e306ccb6f03cc23d40d017385795029ed25b8",
+        "dataset_sha256": "8ba490f2dff079c1e5a2576cc93e589ae4a31e7a3ce5d077e59505bc76048fc8",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "baseline": {
+        "task_id": "3687",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 3,
+        "groups_evaluated": 4,
+        "groups_available": 42,
+        "error_code": -3,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "b06fdfe1c20f346e1c5eea9bf966c0ef0d1077da888c9bbeb4fac8e069ae13e8",
+        "dataset_sha256": "8ba490f2dff079c1e5a2576cc93e589ae4a31e7a3ce5d077e59505bc76048fc8",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "abc390_f",
+      "source": "previously frozen upstream row",
+      "sha256": "a837f17ce285d674ea2dbc3743aee6abcc80e8e4762dabed0304b564d363fa75",
+      "difficulty": "hard",
+      "platform": "atcoder",
+      "public_groups": 3,
+      "function": null,
+      "case_id": 19,
+      "program_sha256": {
+        "baseline": "31fabc1ea47295576582306cfb4518721234d28ecb8485b48d99d164ea0aa8bd",
+        "revision": "ade0ba9559e8998e8ddf49f1fb60da9f098a7e66de0fde07dbc7e5865fb215a3"
+      },
+      "case_definition_sha256": "2a5cf010ae4a8c6be7d5d6c44f3fbf21dcf5ee496fd1f94b598c6f917bf4e378",
+      "previous_fixed_input": {
+        "source": "历史官方公开样例",
+        "baseline": "117",
+        "expected": "129"
+      },
+      "baseline": {
+        "task_id": "abc390_f",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 2,
+        "groups_evaluated": 3,
+        "groups_available": 43,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "31fabc1ea47295576582306cfb4518721234d28ecb8485b48d99d164ea0aa8bd",
+        "dataset_sha256": "a837f17ce285d674ea2dbc3743aee6abcc80e8e4762dabed0304b564d363fa75",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "revision": {
+        "task_id": "abc390_f",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 43,
+        "groups_evaluated": 43,
+        "groups_available": 43,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "ade0ba9559e8998e8ddf49f1fb60da9f098a7e66de0fde07dbc7e5865fb215a3",
+        "dataset_sha256": "a837f17ce285d674ea2dbc3743aee6abcc80e8e4762dabed0304b564d363fa75",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    }
+  ],
+  "summary": {
+    "first19": {
+      "paired": 19,
+      "expected_pairs": 19,
+      "verdicts": {
+        "failed": 21,
+        "accepted": 17
+      },
+      "baseline_accepted": 0,
+      "revision_accepted": 17,
+      "repaired": 17,
+      "regressions": 0
+    },
+    "remaining67": {
+      "final_judged": 67,
+      "total": 67,
+      "accepted_baseline": 57,
+      "accepted_revision": 1,
+      "still_failed": 9,
+      "official_baselines_judged": 67,
+      "official_revisions_judged": 10,
+      "statuses": {
+        "accepted_baseline": 57,
+        "still_failed": 9,
+        "accepted_revision": 1
+      }
+    },
+    "full_test_tasks": 86,
+    "expected_tasks": 86
+  }
+}

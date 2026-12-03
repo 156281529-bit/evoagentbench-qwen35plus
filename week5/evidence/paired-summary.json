@@ -1,0 +1,246 @@
+{
+  "model": "qwen3.5-plus",
+  "scope": "same fixed input and one archived candidate per arm",
+  "protocol": {
+    "baseline": "native skill catalog without the human flow example",
+    "guided": "native skill catalog with the human flow example and order validation",
+    "pass_criterion": "native flow registration and execution, with exact match to the fixed expected output",
+    "rejected": "a model proposal was returned but did not reach a native verification result"
+  },
+  "paired_cases": 10,
+  "total_cases": 10,
+  "totals": {
+    "baseline": {
+      "passed": 5,
+      "failed": 0,
+      "rejected": 5,
+      "error": 0,
+      "pending": 0
+    },
+    "guided": {
+      "passed": 10,
+      "failed": 0,
+      "rejected": 0,
+      "error": 0,
+      "pending": 0
+    }
+  },
+  "pairs": {
+    "both_passed": 5,
+    "guided_only": 5,
+    "baseline_only": 0,
+    "neither_passed": 0
+  },
+  "cases": [
+    {
+      "case_id": 1,
+      "task_id": "abc319_c",
+      "receipt": "dynamic-case1.json",
+      "baseline": {
+        "status": "rejected",
+        "registered": false,
+        "before": null,
+        "after": null,
+        "expected": "0.666666666666666666666666666667",
+        "reason": "RSI-Flow 返回 HTTP 700 · [Runtime]422 UNPROCESSABLE_ENTITY \"Invalid parameter or result signature\""
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "before": "0.6666666666666666",
+        "after": "0.666666666666666666666666666667",
+        "expected": "0.666666666666666666666666666667",
+        "reason": null
+      }
+    },
+    {
+      "case_id": 2,
+      "task_id": "abc324_f",
+      "receipt": "dynamic-case2.json",
+      "baseline": {
+        "status": "passed",
+        "registered": true,
+        "before": "2.6666666666666670",
+        "after": "2.6666666666666667",
+        "expected": "2.6666666666666667",
+        "reason": null
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "before": "2.6666666666666670",
+        "after": "2.6666666666666667",
+        "expected": "2.6666666666666667",
+        "reason": null
+      }
+    },
+    {
+      "case_id": 3,
+      "task_id": "arc184_c",
+      "receipt": "dynamic-case3.json",
+      "baseline": {
+        "status": "rejected",
+        "registered": false,
+        "before": null,
+        "after": null,
+        "expected": "4",
+        "reason": "RSI-Flow 返回 HTTP 700 · [Runtime]422 UNPROCESSABLE_ENTITY \"Skill binding changes a parameter name\""
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "before": "5",
+        "after": "4",
+        "expected": "4",
+        "reason": null
+      }
+    },
+    {
+      "case_id": 4,
+      "task_id": "abc376_g",
+      "receipt": "dynamic-case4.json",
+      "baseline": {
+        "status": "rejected",
+        "registered": false,
+        "before": null,
+        "after": null,
+        "expected": "582309208",
+        "reason": "RSI-Flow 返回 HTTP 700 · [Runtime]422 UNPROCESSABLE_ENTITY \"Skill binding changes a parameter name\""
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "before": "83187032",
+        "after": "582309208",
+        "expected": "582309208",
+        "reason": null
+      }
+    },
+    {
+      "case_id": 5,
+      "task_id": "arc186_c",
+      "receipt": "dynamic-case5.json",
+      "baseline": {
+        "status": "passed",
+        "registered": true,
+        "before": "1",
+        "after": "0",
+        "expected": "0",
+        "reason": null
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "before": "1",
+        "after": "0",
+        "expected": "0",
+        "reason": null
+      }
+    },
+    {
+      "case_id": 6,
+      "task_id": "arc186_d",
+      "receipt": "dynamic-case6.json",
+      "baseline": {
+        "status": "passed",
+        "registered": true,
+        "before": "3",
+        "after": "2",
+        "expected": "2",
+        "reason": null
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "before": "3",
+        "after": "2",
+        "expected": "2",
+        "reason": null
+      }
+    },
+    {
+      "case_id": 7,
+      "task_id": "arc186_e",
+      "receipt": "dynamic-case7.json",
+      "baseline": {
+        "status": "rejected",
+        "registered": false,
+        "before": null,
+        "after": null,
+        "expected": "417833302",
+        "reason": "RSI-Flow 返回 HTTP 700 · [Runtime]422 UNPROCESSABLE_ENTITY \"Skill binding changes a parameter name\""
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "before": "912271155",
+        "after": "417833302",
+        "expected": "417833302",
+        "reason": null
+      }
+    },
+    {
+      "case_id": 8,
+      "task_id": "arc188_d",
+      "receipt": "dynamic-case8.json",
+      "baseline": {
+        "status": "passed",
+        "registered": true,
+        "before": "231709392",
+        "after": "758094847",
+        "expected": "758094847",
+        "reason": null
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "before": "231709392",
+        "after": "758094847",
+        "expected": "758094847",
+        "reason": null
+      }
+    },
+    {
+      "case_id": 9,
+      "task_id": "3638",
+      "receipt": "dynamic-case9.json",
+      "baseline": {
+        "status": "rejected",
+        "registered": false,
+        "before": null,
+        "after": null,
+        "expected": "1",
+        "reason": "RSI-Flow 返回 HTTP 700 · [Runtime]422 UNPROCESSABLE_ENTITY \"Skill binding changes a parameter name\""
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "before": "2",
+        "after": "1",
+        "expected": "1",
+        "reason": null
+      }
+    },
+    {
+      "case_id": 10,
+      "task_id": "arc195_d",
+      "receipt": "dynamic-case10.json",
+      "baseline": {
+        "status": "passed",
+        "registered": true,
+        "before": "2",
+        "after": "3",
+        "expected": "3",
+        "reason": null
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "before": "2",
+        "after": "3",
+        "expected": "3",
+        "reason": null
+      }
+    }
+  ]
+}

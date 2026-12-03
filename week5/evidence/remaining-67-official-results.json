@@ -1,0 +1,2356 @@
+{
+  "source": "course_frontend_rsi_flow_official_linux_judge",
+  "prepared_data_sha256": "15047ea7f7a654880570e2153f3d9a284444b09900b9229f8bd69ecf15800c49",
+  "model": "qwen3.5-plus",
+  "judge": {
+    "image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  },
+  "started": "2026-12-03T09:23:07.582168+00:00",
+  "protocol": {
+    "baseline": "rejudge frozen historical Qwen program when available, otherwise generate one Qwen submission",
+    "revision": "a formally failed baseline may receive one new Qwen candidate; hidden expected outputs are not given to the model",
+    "verification": "published public and private groups, pinned original Linux LiveCodeBench judge, network disabled"
+  },
+  "cases": [
+    {
+      "id": "3423",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "3cdb11c60f2e59ad46d4f2e511cf4dbafadeea66d81e7ecf1d472e75286820cd",
+        "judge_platform": "Linux",
+        "task_id": "3423",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "005878b3-52d6-4a59-b169-47191cc1559f",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 27,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 27,
+        "candidate_sha256": "2e81cb17f22ed904d01f307d986d1e5864b0aa51a149487d0bd6c62a5180a99c",
+        "passed": 27,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 709,
+            "total_tokens": 3124,
+            "completion_tokens": 2415
+          },
+          "attempts": 1,
+          "proposal_sha256": "786b7c477745948d953c9c14018fd126a67fcd94b16fd7117b2936750a088392"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 47419
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "3762",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "253882c4aa94d1bef714a575c6ef122a06d24c430e57d3694e30bea488ce4110",
+        "judge_platform": "Linux",
+        "task_id": "3762",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "e0931e6a-c919-4618-b26e-9e6aea3f12a9",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 42,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "d3987ecfd0c5933be318991ca12041bda35cc83071eaaf9f8b3d9be888a6f3cf",
+        "error_code": -2,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 840,
+            "total_tokens": 13840,
+            "completion_tokens": 13000
+          },
+          "attempts": 1,
+          "proposal_sha256": "0e726863fc6203aa177d3f947db4675b26843ea0d5331a9671d53649f30c50ba"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 162052
+      },
+      "status": "still_failed",
+      "revision": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "253882c4aa94d1bef714a575c6ef122a06d24c430e57d3694e30bea488ce4110",
+        "judge_platform": "Linux",
+        "task_id": "3762",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "1b17ae10-b195-4d53-997f-10da0f8c1233",
+        "stage": "revision",
+        "judge_python": "3.12.16",
+        "groups_available": 42,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "252b799acec993ce47b85ec0e957f2e160a454cc7dba29cdd0fe4ecfc5aa6fec",
+        "error_code": -2,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 14043,
+            "total_tokens": 15418,
+            "completion_tokens": 1375
+          },
+          "attempts": 1,
+          "proposal_sha256": "21419e64cad5dc9736319915bf686401509a1b627a3f253cc2c88585afb52143"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 18801
+      }
+    },
+    {
+      "id": "abc320_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "b7a66dfff08a6786b710ab29a6e570a5fe09819dfe54454bd43c03989684e537",
+        "judge_platform": "Linux",
+        "task_id": "abc320_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "d1f74a1f-0562-451f-92fa-2ccdcb723df2",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 9,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 9,
+        "candidate_sha256": "ffcdb96965badbd42886abccd4249e02c2d88a0c7976b4292fda4c520921141d",
+        "passed": 9,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 374,
+            "total_tokens": 517,
+            "completion_tokens": 143
+          },
+          "attempts": 1,
+          "proposal_sha256": "2cf228e8f485c00c6b3b5a00b3a70a4d8d6e9056bec770979acc853b0397cfff"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 3694
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc322_c",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "2df99b69055e5b4ffe3f0626955a03e3746ad1ab0ad77a91007d75bec886e874",
+        "judge_platform": "Linux",
+        "task_id": "abc322_c",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "f362e12e-e325-4b06-af55-322f850455dc",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 14,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 14,
+        "candidate_sha256": "b0e8e0d8d67d813e97042237b962fdaac6b739e8ebaaf7a8c15e08640fdf74c5",
+        "passed": 14,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 2132
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc324_a",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "1c857c09de0c8f592b1446f9addbb9fae671eb22ec079406ff0b110fee51d716",
+        "judge_platform": "Linux",
+        "task_id": "abc324_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "a0d139ee-0d57-4de0-8ffd-f265f4c7acb1",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 15,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 15,
+        "candidate_sha256": "f35e0ccd8726a200e06673d3e9c575712cd9dfa994a57e0390f8bdf03c5f4549",
+        "passed": 15,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1161
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc325_e",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "0984f7126abee161d9abec7ba867cd6649b4c5238b064434274decccdcbfb739",
+        "judge_platform": "Linux",
+        "task_id": "abc325_e",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "4e55b72b-67f8-4a9e-bb09-ddce29523975",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 15,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 15,
+        "candidate_sha256": "0e3b4cfc47c1a1847c073324021383faa9346f6981d00e73f8fc42d8b9df49ef",
+        "passed": 15,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 6733
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc327_c",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "b4e9842fccb66b16215aac753aacc0098d685f75f4b414ef5e7357c21737e789",
+        "judge_platform": "Linux",
+        "task_id": "abc327_c",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "d4899178-97d5-45b6-979e-c9a437728d58",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 15,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 15,
+        "candidate_sha256": "45a91b63542a7515db09adc1772818368cea2747bf386478034ed29ba1447735",
+        "passed": 15,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1175
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc327_d",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "4e344772391874cc578b7a0113dc447460f4c09a628ec5bafc1643e8d4de37dc",
+        "judge_platform": "Linux",
+        "task_id": "abc327_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "6fc6e2b3-9040-4ddd-b874-7b368845386f",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 16,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 16,
+        "candidate_sha256": "8568131751a573e803f3c2ebb279443bfbcf1d9fa8803f2f582ecaec91bab885",
+        "passed": 16,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 2336
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc328_b",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "ae3a9abbd663643352ecfd0a5dc7148d82c28e3666742770d4c851e99fa6e232",
+        "judge_platform": "Linux",
+        "task_id": "abc328_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "e1a5993d-f19b-4423-a48d-4ecd17052a23",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 15,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 15,
+        "candidate_sha256": "61eabd822b7f5f7628d57edbfe974177c4780c2c1a46c1b30339124c2741e4fe",
+        "passed": 15,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1121
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc330_a",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "434e16d84ddeb7d9f6ae3c6e7c1d46e7b4c9d2ec97f4ee17ae003819eeeed9da",
+        "judge_platform": "Linux",
+        "task_id": "abc330_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "4e6f17ff-3794-4653-9e15-dc2d0edc7808",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 15,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 15,
+        "candidate_sha256": "edce0bd93d743d5a25230ee561a684dcda9601b2ade741bffb9eedd672fff5bc",
+        "passed": 15,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1147
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc336_b",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "75db174fcbb2bccd3a5db42d9bd7721476402360eccae97b6a15d3a5e6f1a033",
+        "judge_platform": "Linux",
+        "task_id": "abc336_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "876307d3-6557-41fb-8482-f636f3837927",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 15,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 15,
+        "candidate_sha256": "8014c041556ec39b77f9cf1ca509a9b0b07df236ac6547cbd5fa87584e136aed",
+        "passed": 15,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1176
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc338_a",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "0fe8e118c60d81de2469fa3a4bf0a89e785939073c94db1c7ad29295e4fd55f2",
+        "judge_platform": "Linux",
+        "task_id": "abc338_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "116acbd6-2a1e-4094-8992-12f619f0b778",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 16,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 16,
+        "candidate_sha256": "b42e2217ec0d8c04848279d6ba2469c2bc179b357842253d09b753cb58fd399e",
+        "passed": 16,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1229
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc338_b",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "3a40e9bcc6be77848be6e72832f756a4151a0a7e8d5ca24625818d6dd007b350",
+        "judge_platform": "Linux",
+        "task_id": "abc338_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "04ea2101-05a7-4b58-a71d-429edb53f818",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 11,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 11,
+        "candidate_sha256": "ec2886e46993e2a30ce495b460bad720b3359921d1d78b494a6001f12654060b",
+        "passed": 11,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1157
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc339_b",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "244c0ad6d97f18f2d5962d896f2ff44e6a0f317d11a45edc93a85cafd81043bc",
+        "judge_platform": "Linux",
+        "task_id": "abc339_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "a6aef21c-0647-4263-a6d6-2cc2a10a241d",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 15,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 15,
+        "candidate_sha256": "9734cbf52cba7671b4e7f5d050c837ccbad32ffbf54aa252ca6c7bf13654c5b1",
+        "passed": 15,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1099
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc339_d",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "57f2df90a566ab4b9c6281742ac64e71fa66e144a4d7b321272988dd02d855cd",
+        "judge_platform": "Linux",
+        "task_id": "abc339_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "7d123e9c-7ed7-43ae-a84f-41ef5adcccd9",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 15,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 15,
+        "candidate_sha256": "c0c4c5f3f4905185f2aa6f646dd78a83d04708bfb144ca6a63149f66e7e4cbc6",
+        "passed": 15,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 23143
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc352_e",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "0ae0f2475ab9a1570dabe00fa575caf842d2a7e05aaf67259209d689859e8cac",
+        "judge_platform": "Linux",
+        "task_id": "abc352_e",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "17f5d078-22d0-4e1c-850f-7e9c7a804229",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 28,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 28,
+        "candidate_sha256": "550fab93ec3fa0f3d63a6f22254efb75a2c421ba19d666a624a2b0275b43f5bc",
+        "passed": 28,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 14605
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc353_a",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "e0ef2c99cafcbccf64c18cdb87b615cef17c34f87df8f61c0a91c55d7709c48b",
+        "judge_platform": "Linux",
+        "task_id": "abc353_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "91ad40d7-775e-4749-9340-7b9c2068b151",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 15,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 15,
+        "candidate_sha256": "68407f810545cab7ede19d797ac0623dbd26183ba37b2217763d6cdf6dfea78f",
+        "passed": 15,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1058
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc353_b",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "34e4c14bfd7dc68cff683de1a9c78a190ce5c34a66722764a999138379acc925",
+        "judge_platform": "Linux",
+        "task_id": "abc353_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "916c66f5-4da9-4824-9cd0-27a97f573aa9",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 15,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 15,
+        "candidate_sha256": "8521322d7a61f025eea9efe94f443d5c6855c282335863009cdde3afef0c0ed6",
+        "passed": 15,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1183
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc354_b",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "1ce570552be9054f267406174a958169418063f68281833eae7baecf50eb606a",
+        "judge_platform": "Linux",
+        "task_id": "abc354_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "01538258-91a8-434d-97bc-df4f719768f2",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 14,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 14,
+        "candidate_sha256": "21549b6bc40dbb8458628a59218a77fd365ebb75bf408507f1572d2423e5c068",
+        "passed": 14,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1097
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc356_b",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "7f5dcd438d701fd83471fe7a0470e0c51bd421644d3aa696ca0dd14674f3c779",
+        "judge_platform": "Linux",
+        "task_id": "abc356_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "c716978f-8e8b-4cea-97c5-9db8cac06ba9",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 22,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 22,
+        "candidate_sha256": "a33b82a0e17c8738faf0e06c666a737f246c9ab4821b4c96998b1b79d95d5be4",
+        "passed": 22,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 667,
+            "total_tokens": 887,
+            "completion_tokens": 220
+          },
+          "attempts": 1,
+          "proposal_sha256": "a9c818eebbc0884d3f1814692650ffe65c8496ff6f88ed2d5c74bfc9241a3bbb"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 4793
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc356_c",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "04efd7dc35c26b5430bfd7d2f350f2fac7bb7be96276607f43a950f3d83f6c8f",
+        "judge_platform": "Linux",
+        "task_id": "abc356_c",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "482ad55b-8655-461e-826b-e4e299069c19",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 31,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 31,
+        "candidate_sha256": "35d590d4dac37a221ad01ffb681563f00d186382b6bcd7e3f766bc084039d501",
+        "passed": 31,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 2385
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc357_b",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "c9859ee72f1cdfae2d5e96abe576a6c6c8aa570b84a81371777c805afb757f46",
+        "judge_platform": "Linux",
+        "task_id": "abc357_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "0748a8cd-907b-4463-a72b-1db02fc09deb",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 13,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 13,
+        "candidate_sha256": "06acf802a8b737c79659cb81fc9f333b88aa133ad1ea28758cac4621d64ecff7",
+        "passed": 13,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 464,
+            "total_tokens": 578,
+            "completion_tokens": 114
+          },
+          "attempts": 1,
+          "proposal_sha256": "8b59989704e5416554fca843a0cc2bd347d4f8ee0bfc13842369136a0bc6250c"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 3111
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc357_e",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "c094aa48cfbb110356028124b90376dd6cf45d12ad5a67fbc7fc02a90413f70f",
+        "judge_platform": "Linux",
+        "task_id": "abc357_e",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "9aebb4f7-487c-4387-acf3-3102ffe0a5aa",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 23,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 23,
+        "candidate_sha256": "519d1092b844a97c9a360fed2817f5599bae9643b046635d8effb4c5c3372610",
+        "passed": 23,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 4818
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc358_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "f4021469d582a9376ecc764db4c409ef501a021f99adbe283a5c9d863f2246bd",
+        "judge_platform": "Linux",
+        "task_id": "abc358_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "b0fc1b98-b453-4ff9-8b0d-e3ea90081f5b",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 11,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 11,
+        "candidate_sha256": "a390bdf780f1b22fcb1f57af10c3f7b3dfa91c6b18c04c09db4a10f8f19fe9f0",
+        "passed": 11,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 417,
+            "total_tokens": 542,
+            "completion_tokens": 125
+          },
+          "attempts": 1,
+          "proposal_sha256": "c52045aacb46266edc46b4a5e754652ba068dbf8cbdb072cb244a3847c068219"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 3346
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc359_c",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "77b3f59ada9fbd5f29aaa974d7f6219a6d7fd43a10bf0052a5c377c06e7b6444",
+        "judge_platform": "Linux",
+        "task_id": "abc359_c",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "97ec2225-99ee-4557-8d93-46df695409d5",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 31,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 31,
+        "candidate_sha256": "48dbcb07d316d304b53b605f2e3f0dd9b7901f92a8f23904bd277aa988dee7fe",
+        "passed": 31,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 1060,
+            "total_tokens": 8276,
+            "completion_tokens": 7216
+          },
+          "attempts": 1,
+          "proposal_sha256": "8d0554ee4aed402d255aef3b6cbed2e4636b94c25edbb69db66d1fc351aca35e"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 90641
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc359_e",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "0536cccd1b43f17335ae8898449a022b51947005f38a2324ac48505c44db98fa",
+        "judge_platform": "Linux",
+        "task_id": "abc359_e",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "8fd4bb69-3975-47b6-b681-866485b0b132",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 31,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 31,
+        "candidate_sha256": "353e4bcb640f16c7bdc54110effc4ac06b733db93a34a826b3eb121c616fe61c",
+        "passed": 31,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 1203,
+            "total_tokens": 11329,
+            "completion_tokens": 10126
+          },
+          "attempts": 1,
+          "proposal_sha256": "1d27098ad0e6fd5219355cdc23a4f3fc8cb24008b1eb9e72204a88daf99455e2"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 130744
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc361_e",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "edbeed5254eab0e98aa588fa65be32d84e850f5cbcd477ef091bb91c4dd4fb2e",
+        "judge_platform": "Linux",
+        "task_id": "abc361_e",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "fab9a1d5-0526-434d-8e57-aa7a72ab93ff",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 22,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 22,
+        "candidate_sha256": "58ae86398d1df1c09a5193d2454eb7801ef7721dc740426cba5b54a72fab8399",
+        "passed": 22,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 775,
+            "total_tokens": 1294,
+            "completion_tokens": 519
+          },
+          "attempts": 1,
+          "proposal_sha256": "1d011f4a51356c20ee7491cbd3dfaa2bb4c3b389d518061b21f3a250fc4d2fb4"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 17697
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc361_f",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "a4758405327f4f54fb7208a1d0a6796be4d8a11973cf7135607d58ff248726eb",
+        "judge_platform": "Linux",
+        "task_id": "abc361_f",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "4ebec904-6643-431d-9037-eb66e60d5265",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 30,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 30,
+        "candidate_sha256": "b66012d551cb3c54e42728a36f605926d249bbab837f249089094f147827126c",
+        "passed": 30,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 404,
+            "total_tokens": 8187,
+            "completion_tokens": 7783
+          },
+          "attempts": 1,
+          "proposal_sha256": "5f8e8be45e178c2be066a0c3b3086e2b895a62d4136ecb301d24147ab24af2c9"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 104164
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc363_b",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "7c6f08f487dcfc90004126ff4f9427a9480a3c8a4029e762af5c4c0908cbe14a",
+        "judge_platform": "Linux",
+        "task_id": "abc363_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "5d4025d5-443f-4014-91ec-f2d648e772bd",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 23,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 23,
+        "candidate_sha256": "bfb77cf8edbcaebca8abc3e8a9a644f405e249354c61abefadf236aa288944e9",
+        "passed": 23,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 737,
+            "total_tokens": 1167,
+            "completion_tokens": 430
+          },
+          "attempts": 1,
+          "proposal_sha256": "3064c1d6a7a682823e20664b8078fe91791ac84053ef1e0876aea018ea90d2bc"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 7025
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc365_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "5a9fd7c3024efb5a359b53330b5907cc90b2566f4e75fe62bb6b60d986be26c8",
+        "judge_platform": "Linux",
+        "task_id": "abc365_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "acf48aa9-eae7-4c4d-9d41-cc646a2c9210",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 14,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 14,
+        "candidate_sha256": "13a8bc567288f6aa2a87943cc24c41227052f1f0617ca0860bf6fa72c2c7d51f",
+        "passed": 14,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 667,
+            "total_tokens": 810,
+            "completion_tokens": 143
+          },
+          "attempts": 1,
+          "proposal_sha256": "0f2bd4a59f8240fb133b5c818589cb87867e7a417ac11afd43fcb797f57fd117"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 3561
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc366_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "40c392f06c412485c5fab745ac8fec0641375b691b0d720b8b4a017fb6f3b633",
+        "judge_platform": "Linux",
+        "task_id": "abc366_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "543c1799-f281-4e47-ad32-4d3b2dc9c3f7",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 21,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 21,
+        "candidate_sha256": "c4e49dbc2472cbe6c5f9d37811874515abff9d4d915c5e7e4b8504ce76f8d7d7",
+        "passed": 21,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 523,
+            "total_tokens": 801,
+            "completion_tokens": 278
+          },
+          "attempts": 1,
+          "proposal_sha256": "a0b030131f21716c52a59054a8de3e7f132cfb150f39f7cb1165c3336edcdde4"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 5177
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc366_d",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "5ea99b1c53941d8f06a20a24dc1e3cec6fc0b97ae87db75e7c3f9d766515bb7f",
+        "judge_platform": "Linux",
+        "task_id": "abc366_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "ee04c520-cffc-403a-a8eb-1f84be8c100f",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 20,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 20,
+        "candidate_sha256": "dd35b02d7d909b858493a40b87f64c18ad7eb9c0a7fe4940a724fec80b1d66a5",
+        "passed": 20,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 1724,
+            "total_tokens": 2795,
+            "completion_tokens": 1071
+          },
+          "attempts": 1,
+          "proposal_sha256": "72ad3a2bb94eb5ea5e3f44b8ed82664ef34a4c7cbfb26395772f8197d62ec104"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 30552
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc367_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "783bb8929a62c478668e9386858c156cf45e5dbdaa4bb7956c044fd3057a56a0",
+        "judge_platform": "Linux",
+        "task_id": "abc367_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "1c0be79e-5232-43a7-b53e-c639e641b5f9",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 14,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 14,
+        "candidate_sha256": "c98dd8c57e9c593bd4e5908b07669f093e212c4677e9a8c0baf4d429d4e3adb4",
+        "passed": 14,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 611,
+            "total_tokens": 905,
+            "completion_tokens": 294
+          },
+          "attempts": 1,
+          "proposal_sha256": "eeb966b4be738971632840f42f7a4400d56af14791a2165b0e079dcc73f69452"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 5650
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc367_g",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "948d8c7c74d5467875da4a282ba840b72d8d8cb48d472c9a0ba02c5b7b01ee6c",
+        "judge_platform": "Linux",
+        "task_id": "abc367_g",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "901a0403-2861-4a95-867c-09444c0ce265",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 21,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "4291d6ec56d1c17ab016167412a1d110ace505d3e4fa8defd7c2e604b38e42a5",
+        "error_code": -4,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 1177,
+            "total_tokens": 14177,
+            "completion_tokens": 13000
+          },
+          "attempts": 1,
+          "proposal_sha256": "fcfb3671659f6747b645094ab2049dabc823d2406d4b93b83e70c2595e9b2353"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 162253
+      },
+      "status": "still_failed",
+      "revision": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "948d8c7c74d5467875da4a282ba840b72d8d8cb48d472c9a0ba02c5b7b01ee6c",
+        "judge_platform": "Linux",
+        "task_id": "abc367_g",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "6aaf414b-d6c7-434c-9253-2aac813cab55",
+        "stage": "revision",
+        "judge_python": "3.12.16",
+        "groups_available": 21,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 4,
+        "candidate_sha256": "6216f099ca087fc6e2639d235c74de9a6d76308a9dd48460a4773c826aa6718e",
+        "error_code": -3,
+        "passed": 3,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 14463,
+            "total_tokens": 16446,
+            "completion_tokens": 1983
+          },
+          "attempts": 1,
+          "proposal_sha256": "e790f371902c0808a50ed295f5a084ea0470a940885bcae25e9bf9d5fe4b1bd5"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 39250
+      }
+    },
+    {
+      "id": "abc370_g",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "fcc51ceea312e4033f973cd30a0de675825f1525187c13dcea47beee34932c94",
+        "judge_platform": "Linux",
+        "task_id": "abc370_g",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "409b2f80-3f05-4705-b872-1d03f1f3925a",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 29,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "c9a3adaa7d3a2bcca19e54b7e8b9198effd3af37a6ad8ac6292c9b91308d7fd8",
+        "error_code": -4,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 547,
+            "total_tokens": 13547,
+            "completion_tokens": 13000
+          },
+          "attempts": 1,
+          "proposal_sha256": "2a33754efb816a45e64de872b2ac0b0c29723ffbd866d79b36dc553c2bc38a4c"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 161597
+      },
+      "status": "still_failed",
+      "revision": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "fcc51ceea312e4033f973cd30a0de675825f1525187c13dcea47beee34932c94",
+        "judge_platform": "Linux",
+        "task_id": "abc370_g",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "997fd7f9-35fb-4c2d-94ca-abe1dca69bed",
+        "stage": "revision",
+        "judge_python": "3.12.16",
+        "groups_available": 29,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "53ffaa4e1e79b88bb00994d379665d8f98a348fec6bb433e797d8b3ca57c6f51",
+        "error_code": -4,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 13735,
+            "total_tokens": 19710,
+            "completion_tokens": 5975
+          },
+          "attempts": 1,
+          "proposal_sha256": "add2cbc7de708defa2126a3728b7b0a84c02508599b791564cd2dce96e7ba140"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 75270
+      }
+    },
+    {
+      "id": "abc372_f",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "0bd80545ce8bfefe114538cbe43d54bd1356ffc1aaa1a0dbab6ec16ac340cc1d",
+        "judge_platform": "Linux",
+        "task_id": "abc372_f",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "6a9e3003-1bb4-453a-92e1-7cd95f7572e1",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 28,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "dcc2f3ed584869288d5c4c103da695352b2b36248286bbb6e766cf833a02484d",
+        "error_code": -4,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 1158,
+            "total_tokens": 14158,
+            "completion_tokens": 13000
+          },
+          "attempts": 1,
+          "proposal_sha256": "e9561a05da7648acb09947e97063facb53df137ef629d323898eeeefc3896e54"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 162148
+      },
+      "status": "still_failed",
+      "revision": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "0bd80545ce8bfefe114538cbe43d54bd1356ffc1aaa1a0dbab6ec16ac340cc1d",
+        "judge_platform": "Linux",
+        "task_id": "abc372_f",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "d703cfad-1a9f-4aed-bb77-44310c73d7a7",
+        "stage": "revision",
+        "judge_python": "3.12.16",
+        "groups_available": 28,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 4,
+        "candidate_sha256": "f3c3d9bbd0ee277c8f2b19e01c8c73c7b88bb4b6b25f030f3019c45eee7f19be",
+        "error_code": -3,
+        "passed": 3,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 14508,
+            "total_tokens": 16431,
+            "completion_tokens": 1923
+          },
+          "attempts": 1,
+          "proposal_sha256": "4f100d0b2a6e35fd621121e4cfeeb7b94127dc894afe67a8f869191769a5ac8b"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 31700
+      }
+    },
+    {
+      "id": "abc373_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "c9ec7fb9527e3bcf7c4e78ea7d0476ffe79d7c009f58d15879702b02c922326a",
+        "judge_platform": "Linux",
+        "task_id": "abc373_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "5f5c8e18-d67c-482a-88c2-0ed28a064a00",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 20,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 20,
+        "candidate_sha256": "9cb678c0405768e36e25be243a1ddd57ed820e3a03d8b8b5aea1a7cd27b89d13",
+        "passed": 20,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 595,
+            "total_tokens": 691,
+            "completion_tokens": 96
+          },
+          "attempts": 1,
+          "proposal_sha256": "88826fecc400064698b1e570c6f4b45609126b126ce10b054dca95061a13a548"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 3206
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc374_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "8a5f44d8c42fa665798638e87755412e4b4f06d439b3d8093be369b7bb817454",
+        "judge_platform": "Linux",
+        "task_id": "abc374_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "a7d69a49-ced5-490d-91af-506deb5c5ce6",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 19,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 19,
+        "candidate_sha256": "023f3d1d98b9f3deb3cb0d725db6f0a7d93519b0a8f05267aa1e32231f874979",
+        "passed": 19,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 369,
+            "total_tokens": 446,
+            "completion_tokens": 77
+          },
+          "attempts": 1,
+          "proposal_sha256": "d111643f75e2c3cdf6e322fa6b48fe5751ed8946d1f7360998f5dec0593bbc21"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 2786
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc374_c",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "928ddad9a6769daf60884931c98036287df469540e92a9e9d3a07288502c1b50",
+        "judge_platform": "Linux",
+        "task_id": "abc374_c",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "d96adbbc-44da-47f1-bd2b-837e76523500",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 30,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 30,
+        "candidate_sha256": "c20b2c39f5f3c0456c96959a47825018158059c2eb6b6a85547e74da821f4bed",
+        "passed": 30,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 20218
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc375_b",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "9cae1062023ba388310423e8dfa2247d0d79ff82b5c2659c81afb8bad32bebb4",
+        "judge_platform": "Linux",
+        "task_id": "abc375_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "b3f6ff87-bc12-40ab-8a70-f214418c4ab0",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 14,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "ebfb429d347c3a211783716c4fd8dfe7a1e3c381d6db5ce3865ce7735337303d",
+        "error_code": -2,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 1075,
+            "total_tokens": 1347,
+            "completion_tokens": 272
+          },
+          "attempts": 1,
+          "proposal_sha256": "2f922f6c8fd2d8ec8c796379b85504722644da60e8fcd8cac86958b8e372ae98"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 5636
+      },
+      "status": "still_failed",
+      "revision": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "9cae1062023ba388310423e8dfa2247d0d79ff82b5c2659c81afb8bad32bebb4",
+        "judge_platform": "Linux",
+        "task_id": "abc375_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "faca4adb-b64b-4520-8b67-e0d2ca6fb08c",
+        "stage": "revision",
+        "judge_python": "3.12.16",
+        "groups_available": 14,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "cd9806a9435cc10bf06a36d6dd2e8bf89e0ef1f613a9fe43a926bf3f19db3d45",
+        "error_code": -2,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 1414,
+            "total_tokens": 1683,
+            "completion_tokens": 269
+          },
+          "attempts": 1,
+          "proposal_sha256": "e6e8c11b8418ae16a64e52820596571f356a56086e7032eb269a64996ce1c225"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 5439
+      }
+    },
+    {
+      "id": "abc376_e",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "a72f9d1f6e6d17f043fd053b0d550abaf9e3a6f638178bce1d33f6a5e0536df3",
+        "judge_platform": "Linux",
+        "task_id": "abc376_e",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "8bce0c43-229f-4b79-aeea-f6744746d6b7",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 38,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 38,
+        "candidate_sha256": "81e512d62abde25ba596b2aceb10c9c434a8af0a9c6d7fb9a0edd9ebb3cb5f65",
+        "passed": 38,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 11880
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc378_c",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "1129e5d6fa39748e1d9291bed33dd36ae518145373fca42bdfa8f038e2acd0d9",
+        "judge_platform": "Linux",
+        "task_id": "abc378_c",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "1d446def-ccb1-4a83-895a-d068b5c0e26c",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 42,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 42,
+        "candidate_sha256": "48520928c91faeba65ab8635fa3c6934a2544765654267e043f0f53b2ba456d8",
+        "passed": 42,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 754,
+            "total_tokens": 969,
+            "completion_tokens": 215
+          },
+          "attempts": 1,
+          "proposal_sha256": "fb7d3f426fbe6beed154bb82d3c5f6ec770a7e252c88fb96df0ce105c41d7361"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 4843
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc378_d",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "5b84d2da69d0ff06df34bf84eabf7646f85c11c4f96519bf3c70dbc15bf6a7de",
+        "judge_platform": "Linux",
+        "task_id": "abc378_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "0b265e55-2a81-432e-b73f-bda985e4cfb2",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "380dc609c35605617f1fa281f5ac055d03194557588358c582a3b86f4c9ae672",
+        "passed": 43,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 2248
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc379_b",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "8dd873c3d19e86884c1b714186481f934eaf97ce0aa80cb24bb5041fe28e73fc",
+        "judge_platform": "Linux",
+        "task_id": "abc379_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "19f08183-1e18-41e9-bd44-1e9a5e907649",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "20c9640c3dc693e0dcb311d9c117944faa88f8f1c28feb38d9e0c465a8157872",
+        "passed": 43,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 558,
+            "total_tokens": 731,
+            "completion_tokens": 173
+          },
+          "attempts": 1,
+          "proposal_sha256": "aa53788c2fcf438f133dc222e5b1a70a4a512c6a486722430563ba1546b41eda"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 3994
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc380_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "e2a8373a4163c1b4c8437962e06a925c4550a8c0c057e12cf5bf6c867fd9a183",
+        "judge_platform": "Linux",
+        "task_id": "abc380_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "9997e5ed-6a41-470a-95c0-4b15a648ed7b",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 44,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 44,
+        "candidate_sha256": "c6af3c811972fc208445a7b8a9a652cddc1cbb1fd8a72bb1374db62bb8a346cc",
+        "passed": 44,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 486,
+            "total_tokens": 620,
+            "completion_tokens": 134
+          },
+          "attempts": 1,
+          "proposal_sha256": "529dcb1df20c38c19dfabe04da25ce654505befa83da0dd228d6faa62d3528bf"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 3500
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc381_b",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "23a8b29bae8bbc0f07ed0c013879f15e23fea72bfed06f44971a44a28a68fdd9",
+        "judge_platform": "Linux",
+        "task_id": "abc381_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "ba446d9b-51d8-461c-9147-7ecefb4ed648",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "cc90028f2c51f7b13a6b40eca2120e94c15a64891caaf51297f19ce7e252a121",
+        "passed": 43,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 563,
+            "total_tokens": 850,
+            "completion_tokens": 287
+          },
+          "attempts": 1,
+          "proposal_sha256": "7df3abd2654c7e5d4152e78329d09b70ea88a3aab741b95df3873cf9341fcf0e"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 5261
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc383_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "8e39a329861a6154add3ad9b3686b7d4d81b42a63226ed4887a8aee6a9cfa0b2",
+        "judge_platform": "Linux",
+        "task_id": "abc383_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "c8f96125-c28a-4772-816c-fd1243fcc807",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "0cd0bc90c342a44eae973469004f158d00bbcc515c42d67c15318d896bdde248",
+        "passed": 43,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 931,
+            "total_tokens": 1198,
+            "completion_tokens": 267
+          },
+          "attempts": 1,
+          "proposal_sha256": "6e88070cfb18a5c63eae690088fe7dc68cca800af92c091c390bf7935ea68eb9"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 5129
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc384_c",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "b5aa194cb2f3cd27a4a7a798c8d321874a47e1f172aa726172d75b82475d39ca",
+        "judge_platform": "Linux",
+        "task_id": "abc384_c",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "3b27f5ae-af68-4731-9aa1-2500e2bd0b04",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "621be15da89d2ea206aa8024b5a7d5fdbd9ab3c78dd2a7db8fcd80e4a2182498",
+        "passed": 43,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1149
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc385_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "d6f96495d794aff11dd6f8dcfc86292bedfcaa09c7c9daf23a2d056af5b36f11",
+        "judge_platform": "Linux",
+        "task_id": "abc385_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "5a8482c9-b6fc-4b25-815d-527e93b3c1c7",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "5168a954b83b3c51817c876ba1b70685d694c9a98318ed356d6502a98b1d4ad2",
+        "passed": 43,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 442,
+            "total_tokens": 1019,
+            "completion_tokens": 577
+          },
+          "attempts": 1,
+          "proposal_sha256": "cdad44fba0ffadb09f4baf41fb2a4cd2f902622e0fc0403c2e12b263c7551a51"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 9098
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc387_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "ac901b7f3d3ca00adf8eff9275f8ebe531adfb1c6face4a397d738e12378b891",
+        "judge_platform": "Linux",
+        "task_id": "abc387_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "1eaf22cd-ce83-48ef-a4db-2ac608846f31",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 44,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 44,
+        "candidate_sha256": "de40936a7af533f1ce38be16ecf281fc02d7dbbf1b1bbb3029d82abe9a18cadc",
+        "passed": 44,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 377,
+            "total_tokens": 468,
+            "completion_tokens": 91
+          },
+          "attempts": 1,
+          "proposal_sha256": "9c3b9b0d9d89dfc5c963950a5fd8c1d50d4e2513ee58cd5163f583fac78b73fe"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 2721
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc387_b",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "0f1af9773b676f26dadaf421def493e456331a514ac88de0baf7864591d5518f",
+        "judge_platform": "Linux",
+        "task_id": "abc387_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "85596673-772b-459d-8159-005b1ba5684e",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "1e4441809e5aa79dd03873be3024f4a5ab409161adce2042bcf7182d5f6d32ca",
+        "passed": 43,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 547,
+            "total_tokens": 671,
+            "completion_tokens": 124
+          },
+          "attempts": 1,
+          "proposal_sha256": "a5e5aaa59a411bc9c831a955dd7e39edbc33165ed8ae93ac58ce437c77915228"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 3244
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc388_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "637d3248e4077055bfc7560d594c15aaf5e57ca8ee9223dee82723b8fdebe9e4",
+        "judge_platform": "Linux",
+        "task_id": "abc388_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "94cc89b4-cbad-44d5-9031-8a6536338f1b",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 42,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 42,
+        "candidate_sha256": "a23e722079f3b24deda0eb7cf0cb29f26846c562303095595cd401fb1d9510c4",
+        "passed": 42,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 380,
+            "total_tokens": 441,
+            "completion_tokens": 61
+          },
+          "attempts": 1,
+          "proposal_sha256": "5fdad627b690c133322bd3c6217861b155bd13856be0f802367740dd01b5c481"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 2456
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc389_d",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "09aef206ea070a7e6ef86b59889f2e5c862d15a336e476351f1751536970eae5",
+        "judge_platform": "Linux",
+        "task_id": "abc389_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "36730df4-e5db-42b1-8115-5318cd8a6f71",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "72c44d715f7848f47875eedde55d647b49bf93b166593f7390b324ba74aa9053",
+        "passed": 43,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 477,
+            "total_tokens": 2499,
+            "completion_tokens": 2022
+          },
+          "attempts": 1,
+          "proposal_sha256": "dc1952ac9eeeac05d07d1e1f507d079b6b37d3d03427628dba4908e07172be2f"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 27976
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc390_c",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "92d8d6839f3f1853a10d9738b1d13b56d93a46f6f0af8176ddf317e5d73e47d2",
+        "judge_platform": "Linux",
+        "task_id": "abc390_c",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "b71fb3a5-37d3-4674-8cc7-4cfb00aab0eb",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "3d779a53fc2d38e57a14d86e8ac1a3f3e41ec732dc83d306adb5623c45d72c2e",
+        "passed": 43,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 992,
+            "total_tokens": 1790,
+            "completion_tokens": 798
+          },
+          "attempts": 1,
+          "proposal_sha256": "2a74522f7b1c5218e9b9552a7044481b00112a502c437f9ec9cd2c747c666077"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 11691
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc391_d",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "46ba9dde775da41396d5aab6bfe45416f28574b768050bef197df92d24162797",
+        "judge_platform": "Linux",
+        "task_id": "abc391_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "6b9441f1-ae5d-4677-940b-10f80f56f9b4",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 42,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "4a96e6871002334275c9595922dc07113120a2dcc19cb84417f57d275073ef4e",
+        "error_code": -4,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 1048,
+            "total_tokens": 14048,
+            "completion_tokens": 13000
+          },
+          "attempts": 1,
+          "proposal_sha256": "7b1b642595eb774d84603b19438f39fbf784b721d7231ec0412c219b2a4fb00c"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 168302
+      },
+      "status": "still_failed",
+      "revision": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "46ba9dde775da41396d5aab6bfe45416f28574b768050bef197df92d24162797",
+        "judge_platform": "Linux",
+        "task_id": "abc391_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "ef606064-d171-467b-88de-2a0cbafb7009",
+        "stage": "revision",
+        "judge_python": "3.12.16",
+        "groups_available": 42,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 15,
+        "candidate_sha256": "8cd1a7ab41892b2c0f1f2cbeaef8b5d7f52de5129dd10d71d20e4159f3e1d13e",
+        "error_code": -2,
+        "passed": 14,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 14398,
+            "total_tokens": 15841,
+            "completion_tokens": 1443
+          },
+          "attempts": 1,
+          "proposal_sha256": "5cf2b084c08e504c333a0120b95ae497254898c3205769f034282e6a1484966f"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 20094
+      }
+    },
+    {
+      "id": "abc392_d",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "9a7059b9621854187574bc973dc38bbca92e57682227a80eb7a5e8e3e31d11d5",
+        "judge_platform": "Linux",
+        "task_id": "abc392_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "2bdd853a-2b3f-484b-ac4f-14c907fe71c0",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 42,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 3,
+        "candidate_sha256": "8c20d38875e95cb5226cc19c45e399b2d1e007ff1ec4b3a5810336ddd3732fd8",
+        "error_code": -2,
+        "passed": 2,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 818,
+            "total_tokens": 1425,
+            "completion_tokens": 607
+          },
+          "attempts": 1,
+          "proposal_sha256": "e48f53874d8719f31e0e9613a81b71ba9f12902332b8f747abffb88f7b5a4b24"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 9461
+      },
+      "status": "still_failed",
+      "revision": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "9a7059b9621854187574bc973dc38bbca92e57682227a80eb7a5e8e3e31d11d5",
+        "judge_platform": "Linux",
+        "task_id": "abc392_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "5c59d994-a47f-4f7d-82d3-60439690b4d2",
+        "stage": "revision",
+        "judge_python": "3.12.16",
+        "groups_available": 42,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 3,
+        "candidate_sha256": "3ed8b2fd58ca83a67bbe5ee3868ee805f0b934e96f6ce55096363cd3284b1414",
+        "error_code": -2,
+        "passed": 2,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 1515,
+            "total_tokens": 1910,
+            "completion_tokens": 395
+          },
+          "attempts": 1,
+          "proposal_sha256": "d71785b6ee42aff22a00b1b7ef086a5bfab5453edeae1118459209a432868abc"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 6551
+      }
+    },
+    {
+      "id": "abc394_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "c3f6902b173b897b34616aa8d11f7fd72ef17105b836e791e8d7725205ba19c5",
+        "judge_platform": "Linux",
+        "task_id": "abc394_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "79561bbe-7a22-41c0-beb8-891ecc1e7909",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "850c71f71fc7bc005ec0833e8145a0020db2302dc60d0001092a2861601844e0",
+        "passed": 43,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 423,
+            "total_tokens": 497,
+            "completion_tokens": 74
+          },
+          "attempts": 1,
+          "proposal_sha256": "5e7e791f053571e07df6814932aba134db2953bf37672795f05cac71608a4fa2"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 2712
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc394_g",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "dc3c4bde151b4302eee0344319045680ea00debe6748ed8a30eded69acdc4280",
+        "judge_platform": "Linux",
+        "task_id": "abc394_g",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "483c0889-5fb7-4189-9210-9764e9512fca",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 41,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 41,
+        "candidate_sha256": "c3c562ddfd61d424bf0fd41521dad085a5345d34ab0f692be80e35119f72de29",
+        "passed": 41,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1106
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc395_c",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "1b66aacea3752dcc4165af039fa0c05918274d709fd512b285702205cce2a068",
+        "judge_platform": "Linux",
+        "task_id": "abc395_c",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "c64c48c4-baeb-415f-9b4a-620180946a10",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "b18fe0ba88b0840a7b0e3847b2eaf66ec7b7aa5e76bec9acae0a6f8c01b23d96",
+        "passed": 43,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 590,
+            "total_tokens": 808,
+            "completion_tokens": 218
+          },
+          "attempts": 1,
+          "proposal_sha256": "420e59c4afed9a7f7f00c9268703bffdf31bc71be516d0a2ef0996c787e7100e"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 4463
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc396_b",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "c37a52d46681b38cee7c74fb087f918b3ddace8b04c672af8ded4cb9ffa2b7e4",
+        "judge_platform": "Linux",
+        "task_id": "abc396_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "16b191e2-3b14-455d-9506-a0fa17749bff",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 42,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 42,
+        "candidate_sha256": "94c4e8470bd3798fd7c8579179403fac68b18962eabb6635ea12f0932b30393f",
+        "passed": 42,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 963,
+            "total_tokens": 1171,
+            "completion_tokens": 208
+          },
+          "attempts": 1,
+          "proposal_sha256": "8ab4d97a417974adfb473bc2acf9cddd841510e996a098aa550695e036a0167e"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 4282
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc397_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "df5d4b419d82ebc5e1ef90adc1c43e34c428bd67e986d114b3baaa249d6b3dff",
+        "judge_platform": "Linux",
+        "task_id": "abc397_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "c869d3f3-38dc-4bfd-ad02-16a5b718404a",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "b21f23716ef24cc188a0c69115eebe2eb81403ca96e6f9394bff6bab63273699",
+        "passed": 43,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 601,
+            "total_tokens": 706,
+            "completion_tokens": 105
+          },
+          "attempts": 1,
+          "proposal_sha256": "6df2eadf6b4f41252c2fd88c508f808f0a197473e688f51c0b5816a484e69ae2"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 2956
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "abc400_b",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "3d5271f2ca07feab38dc07ff253a0fc5ee10f9d145255cc83cfe0dda23cee3da",
+        "judge_platform": "Linux",
+        "task_id": "abc400_b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "a000ddaf-e18f-4bc3-9e86-fb4335b58b40",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 44,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 44,
+        "candidate_sha256": "98b4b9d02575f9f4a22115addb4d256569c3fef4f3f916c9d9290de00904ae0f",
+        "passed": 44,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 543,
+            "total_tokens": 789,
+            "completion_tokens": 246
+          },
+          "attempts": 1,
+          "proposal_sha256": "8f5b2af0f84b76951febfbd13fde66a35b0512536b73858083afae449153212e"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 5410
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "arc182_d",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "d3a846868b359d84185c12f4fa1bdfaeb633bf2965f517809e722ea70b42d856",
+        "judge_platform": "Linux",
+        "task_id": "arc182_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "45d7b913-f1c9-40b9-8425-ff9542cb40f7",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 28,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "03188cee5663adf2faeabfd236533071dbc7a1e95957df7d502c3ffda82df47b",
+        "error_code": -2,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 1236,
+            "total_tokens": 7557,
+            "completion_tokens": 6321
+          },
+          "attempts": 1,
+          "proposal_sha256": "2c1f9b2167085a6f2ff79992c75131c79f66ea399a5a9abd708152cb68d13e5f"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 80989
+      },
+      "status": "still_failed",
+      "revision": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "d3a846868b359d84185c12f4fa1bdfaeb633bf2965f517809e722ea70b42d856",
+        "judge_platform": "Linux",
+        "task_id": "arc182_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "1df23b45-63db-43c6-b580-872b37c3c02c",
+        "stage": "revision",
+        "judge_python": "3.12.16",
+        "groups_available": 28,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "7fbfaa9569b7667e41217d84f7de2c70e8b2190f99f6b94e78556b06d36ca9ea",
+        "error_code": -2,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 7695,
+            "total_tokens": 9467,
+            "completion_tokens": 1772
+          },
+          "attempts": 1,
+          "proposal_sha256": "0ddaabd47fb3b3bb3e945b02aba866b1ebff84ca6206288246daea874ec8c8e9"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 24252
+      }
+    },
+    {
+      "id": "arc183_d",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "b904a7bd3a0de3207388a1deb42c3060644def94ac14410701c5f9e1f6b9eefc",
+        "judge_platform": "Linux",
+        "task_id": "arc183_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "5a7cd6c9-0783-4203-bb2e-e6b39b65a3ec",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 29,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "76bd84b9399a6a2da325dd3948adf6d9c48b7383f95dcf9b1094e3b5163b2756",
+        "error_code": -2,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 1451,
+            "total_tokens": 14451,
+            "completion_tokens": 13000
+          },
+          "attempts": 1,
+          "proposal_sha256": "8c00e01a6341223889be5c6731333b540f38cb9b2c3c856b27dfc3ebaa48ff98"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 173596
+      },
+      "status": "still_failed",
+      "revision": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "b904a7bd3a0de3207388a1deb42c3060644def94ac14410701c5f9e1f6b9eefc",
+        "judge_platform": "Linux",
+        "task_id": "arc183_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "7a0e7823-3ce1-4853-82f2-5dcaf749ead1",
+        "stage": "revision",
+        "judge_python": "3.12.16",
+        "groups_available": 29,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "5e5684c8b357f7f063fa16cfe3ea811b3b1af629f87d1665eb119e6ea5c64386",
+        "error_code": -2,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 14750,
+            "total_tokens": 17783,
+            "completion_tokens": 3033
+          },
+          "attempts": 1,
+          "proposal_sha256": "f701e4b534f504fbaabb9cb5e558ff228f3f9a051e764153da1c7230e9c69fba"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 42468
+      }
+    },
+    {
+      "id": "arc189_c",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "382969d083dfd01043cb5bef612f1b96117cda7f331ca6cc3343969605572cfd",
+        "judge_platform": "Linux",
+        "task_id": "arc189_c",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "1d8ff4a9-3dec-4aa5-9139-2b7f02ed6aa1",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 44,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 44,
+        "candidate_sha256": "d7bf835728113be10d77024b307f67dcd4ca705c2de8feb2401b7d0fead0741e",
+        "passed": 44,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 1693
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "arc190_d",
+      "baseline_origin": "historical_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "4473edb6edc967208329f80d0c5b3a3da37df2e23739b831ff2071d5cc2c858c",
+        "judge_platform": "Linux",
+        "task_id": "arc190_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "d3064c79-4feb-4f25-9c0a-d9274e87c6b1",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "e8f1635214b7a70f63cd398dfba7493809c482779d74ca6234178abd9daa57e6",
+        "passed": 43,
+        "status": "accepted",
+        "reused_saved_program": true,
+        "elapsed_ms": 3614
+      },
+      "status": "accepted_baseline"
+    },
+    {
+      "id": "arc194_a",
+      "baseline_origin": "new_qwen",
+      "baseline": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "5b4003ad19bc4d1c23fac2ab7b8b2ae3ee32272a69588db3a362400838bebef0",
+        "judge_platform": "Linux",
+        "task_id": "arc194_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "393ec380-768b-485a-9c2b-3c683ee88b13",
+        "stage": "baseline",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "36c413dbe5aeb7baa69e16da2f65dae9e78a2c56e04cd515c8e26bbb85fa91cb",
+        "error_code": -4,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 879,
+            "total_tokens": 13879,
+            "completion_tokens": 13000
+          },
+          "attempts": 1,
+          "proposal_sha256": "1dbeeef58d764645000cb643d987d69927caf24029f939bda487d43e51f66cd4"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 168762
+      },
+      "status": "accepted_revision",
+      "revision": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "5b4003ad19bc4d1c23fac2ab7b8b2ae3ee32272a69588db3a362400838bebef0",
+        "judge_platform": "Linux",
+        "task_id": "arc194_a",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "a41c5fc4-1f1f-42c6-bdd1-a607c39add83",
+        "stage": "revision",
+        "judge_python": "3.12.16",
+        "groups_available": 43,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 43,
+        "candidate_sha256": "5eee88bbd166fea32faebd98ff8a1a99266a314147c402641ffbb4c346fd821d",
+        "passed": 43,
+        "status": "accepted",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 14186,
+            "total_tokens": 20193,
+            "completion_tokens": 6007
+          },
+          "attempts": 1,
+          "proposal_sha256": "10357f9f9e1c61992f0998448c4dd20f3820f53fb37956917b5ae64cb8f19ad9"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 76139
+      }
+    }
+  ],
+  "summary": {
+    "final_judged": 67,
+    "total": 67,
+    "accepted_baseline": 57,
+    "accepted_revision": 1,
+    "still_failed": 9,
+    "official_baselines_judged": 67,
+    "official_revisions_judged": 10,
+    "statuses": {
+      "accepted_baseline": 57,
+      "still_failed": 9,
+      "accepted_revision": 1
+    }
+  },
+  "public_float_diagnostics": [
+    {
+      "id": "abc375_b",
+      "scope": "public samples of the final revision only",
+      "statement_tolerance": "1e-6",
+      "samples": [
+        {
+          "number": 1,
+          "official_expected": "6.06449510224597979401",
+          "observed": "6.06449510224598",
+          "absolute_error": "2.0599E-16",
+          "within_tolerance": true
+        },
+        {
+          "number": 2,
+          "official_expected": "384694.57587932075868509383",
+          "observed": "384694.57587932074",
+          "absolute_error": "1.868509383E-11",
+          "within_tolerance": true
+        },
+        {
+          "number": 3,
+          "official_expected": "1414213.56237309504880168872",
+          "observed": "1414213.5623730952",
+          "absolute_error": "1.5119831128E-10",
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "id": "abc392_d",
+      "scope": "public samples of the final revision only",
+      "statement_tolerance": "1e-8",
+      "samples": [
+        {
+          "number": 1,
+          "official_expected": "0.333333333333333",
+          "observed": "0.333333333333333",
+          "absolute_error": "0E-15",
+          "within_tolerance": true
+        },
+        {
+          "number": 2,
+          "official_expected": "0.666666666666667",
+          "observed": "0.666666666666667",
+          "absolute_error": "0E-15",
+          "within_tolerance": true
+        }
+      ]
+    }
+  ],
+  "audit": {
+    "unique_native_receipts": 77,
+    "baseline_sources": {
+      "new_qwen": 42,
+      "historical_qwen": 25
+    },
+    "failure_categories": {
+      "-2": 6,
+      "-3": 2,
+      "-4": 1
+    },
+    "verified_program_and_dataset_hashes": true,
+    "combined_distinct_evaluated": 86
+  }
+}

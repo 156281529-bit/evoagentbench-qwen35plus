@@ -1,0 +1,477 @@
+{
+  "model": "qwen3.5-plus",
+  "total_cases": 10,
+  "metrics": {
+    "baseline": {
+      "model_outcomes": 10,
+      "registered": 5,
+      "executed": 5,
+      "verified": 5,
+      "rejected": 5,
+      "registration_unknown": 0,
+      "request_errors": 0
+    },
+    "signature": {
+      "model_outcomes": 10,
+      "registered": 10,
+      "executed": 10,
+      "verified": 10,
+      "rejected": 0,
+      "registration_unknown": 0,
+      "request_errors": 0
+    },
+    "guided": {
+      "model_outcomes": 10,
+      "registered": 10,
+      "executed": 10,
+      "verified": 10,
+      "rejected": 0,
+      "registration_unknown": 0,
+      "request_errors": 0
+    }
+  },
+  "cases": [
+    {
+      "case_id": 1,
+      "task_id": "abc319_c",
+      "receipt": "dynamic-case1.json",
+      "baseline": {
+        "status": "rejected",
+        "registered": false,
+        "executed": false,
+        "verified": false,
+        "reason": "RSI-Flow 返回 HTTP 700 · [Runtime]422 UNPROCESSABLE_ENTITY \"Invalid parameter or result signature\"",
+        "steps": null
+      },
+      "signature": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      }
+    },
+    {
+      "case_id": 2,
+      "task_id": "abc324_f",
+      "receipt": "dynamic-case2.json",
+      "baseline": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "signature": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      }
+    },
+    {
+      "case_id": 3,
+      "task_id": "arc184_c",
+      "receipt": "dynamic-case3.json",
+      "baseline": {
+        "status": "rejected",
+        "registered": false,
+        "executed": false,
+        "verified": false,
+        "reason": "RSI-Flow 返回 HTTP 700 · [Runtime]422 UNPROCESSABLE_ENTITY \"Skill binding changes a parameter name\"",
+        "steps": null
+      },
+      "signature": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      }
+    },
+    {
+      "case_id": 4,
+      "task_id": "abc376_g",
+      "receipt": "dynamic-case4.json",
+      "baseline": {
+        "status": "rejected",
+        "registered": false,
+        "executed": false,
+        "verified": false,
+        "reason": "RSI-Flow 返回 HTTP 700 · [Runtime]422 UNPROCESSABLE_ENTITY \"Skill binding changes a parameter name\"",
+        "steps": null
+      },
+      "signature": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      }
+    },
+    {
+      "case_id": 5,
+      "task_id": "arc186_c",
+      "receipt": "dynamic-case5.json",
+      "baseline": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "signature": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      }
+    },
+    {
+      "case_id": 6,
+      "task_id": "arc186_d",
+      "receipt": "dynamic-case6.json",
+      "baseline": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_RUN_BASELINE",
+          "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_MATCH_EXPERIENCE",
+          "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_RUN_CANDIDATE",
+          "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_VERIFY",
+          "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_SUMMARIZE"
+        ]
+      },
+      "signature": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_RUN_BASELINE",
+          "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_MATCH_EXPERIENCE",
+          "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_RUN_CANDIDATE",
+          "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_VERIFY"
+        ]
+      }
+    },
+    {
+      "case_id": 7,
+      "task_id": "arc186_e",
+      "receipt": "dynamic-case7.json",
+      "baseline": {
+        "status": "rejected",
+        "registered": false,
+        "executed": false,
+        "verified": false,
+        "reason": "RSI-Flow 返回 HTTP 700 · [Runtime]422 UNPROCESSABLE_ENTITY \"Skill binding changes a parameter name\"",
+        "steps": null
+      },
+      "signature": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY"
+        ]
+      }
+    },
+    {
+      "case_id": 8,
+      "task_id": "arc188_d",
+      "receipt": "dynamic-case8.json",
+      "baseline": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "signature": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY"
+        ]
+      }
+    },
+    {
+      "case_id": 9,
+      "task_id": "3638",
+      "receipt": "dynamic-case9.json",
+      "baseline": {
+        "status": "rejected",
+        "registered": false,
+        "executed": false,
+        "verified": false,
+        "reason": "RSI-Flow 返回 HTTP 700 · [Runtime]422 UNPROCESSABLE_ENTITY \"Skill binding changes a parameter name\"",
+        "steps": null
+      },
+      "signature": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY"
+        ]
+      }
+    },
+    {
+      "case_id": 10,
+      "task_id": "arc195_d",
+      "receipt": "dynamic-case10.json",
+      "baseline": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "signature": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY",
+          "WEEK5_SUMMARIZE"
+        ]
+      },
+      "guided": {
+        "status": "passed",
+        "registered": true,
+        "executed": true,
+        "verified": true,
+        "reason": null,
+        "steps": [
+          "WEEK5_RUN_BASELINE",
+          "WEEK5_MATCH_EXPERIENCE",
+          "WEEK5_RUN_CANDIDATE",
+          "WEEK5_VERIFY"
+        ]
+      }
+    }
+  ],
+  "protocol": {
+    "controls": "baseline and guided outcomes archived from the previous run on the same ten cases",
+    "intervention": "only a field-signature example and guidance for copying the native signatures",
+    "engine_mode": "baseline (same validation as the no-intervention control)",
+    "execution": "observed native receipts for running both archived programs and verifying the output",
+    "verification": "exact match to the fixed expected output"
+  }
+}
