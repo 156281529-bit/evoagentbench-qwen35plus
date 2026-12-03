@@ -1,0 +1,128 @@
+{
+  "judge": {
+    "image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  },
+  "cases": [
+    {
+      "id": "abc391_d",
+      "baseline_sha256": "8cd1a7ab41892b2c0f1f2cbeaef8b5d7f52de5129dd10d71d20e4159f3e1d13e",
+      "sha256": "46ba9dde775da41396d5aab6bfe45416f28574b768050bef197df92d24162797",
+      "counterexample": {
+        "input": "2 1\n1 1\n1 2\n1\n2 2\n",
+        "expected": "No",
+        "archived": "Yes",
+        "search": "Increasing block count, all placements in widths 1–3 and rows 1–4; one failing query retained"
+      },
+      "before": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "46ba9dde775da41396d5aab6bfe45416f28574b768050bef197df92d24162797",
+        "judge_platform": "Linux",
+        "task_id": "abc391_d",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "ef606064-d171-467b-88de-2a0cbafb7009",
+        "stage": "revision",
+        "judge_python": "3.12.16",
+        "groups_available": 42,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 15,
+        "candidate_sha256": "8cd1a7ab41892b2c0f1f2cbeaef8b5d7f52de5129dd10d71d20e4159f3e1d13e",
+        "error_code": -2,
+        "passed": 14,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 14398,
+            "total_tokens": 15841,
+            "completion_tokens": 1443
+          },
+          "attempts": 1,
+          "proposal_sha256": "5cf2b084c08e504c333a0120b95ae497254898c3205769f034282e6a1484966f"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 20094
+      },
+      "after": {
+        "task_id": "abc391_d",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 42,
+        "groups_evaluated": 42,
+        "groups_available": 42,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "7c29d4cd40ebb90c313f5e99a67172df710d2545a2ba7385ec4ec40b8b49fbe2",
+        "dataset_sha256": "46ba9dde775da41396d5aab6bfe45416f28574b768050bef197df92d24162797",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "independent_suite": {
+        "seed": 2026120307,
+        "cases": 2400,
+        "passed": 2400
+      }
+    },
+    {
+      "id": "3762",
+      "baseline_sha256": "252b799acec993ce47b85ec0e957f2e160a454cc7dba29cdd0fe4ecfc5aa6fec",
+      "sha256": "253882c4aa94d1bef714a575c6ef122a06d24c430e57d3694e30bea488ce4110",
+      "counterexample": {
+        "input": "[1, 2]\n3\n",
+        "expected": "2",
+        "archived": "1",
+        "search": "Increasing array size and move budget, exhaustive move simulation"
+      },
+      "before": {
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "dataset_sha256": "253882c4aa94d1bef714a575c6ef122a06d24c430e57d3694e30bea488ce4110",
+        "judge_platform": "Linux",
+        "task_id": "3762",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "invocation": "1b17ae10-b195-4d53-997f-10da0f8c1233",
+        "stage": "revision",
+        "judge_python": "3.12.16",
+        "groups_available": 42,
+        "native_node": "WEEK5_FULL_JUDGE_EVENT",
+        "groups_evaluated": 1,
+        "candidate_sha256": "252b799acec993ce47b85ec0e957f2e160a454cc7dba29cdd0fe4ecfc5aa6fec",
+        "error_code": -2,
+        "passed": 0,
+        "status": "failed",
+        "generation": {
+          "model": "qwen3.5-plus",
+          "usage": {
+            "prompt_tokens": 14043,
+            "total_tokens": 15418,
+            "completion_tokens": 1375
+          },
+          "attempts": 1,
+          "proposal_sha256": "21419e64cad5dc9736319915bf686401509a1b627a3f253cc2c88585afb52143"
+        },
+        "reused_saved_program": false,
+        "elapsed_ms": 18801
+      },
+      "after": {
+        "task_id": "3762",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 42,
+        "groups_evaluated": 42,
+        "groups_available": 42,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "585a1489bf95f5d36c5110e717d07c6b4458af2b75b4164c6696ca973a02395d",
+        "dataset_sha256": "253882c4aa94d1bef714a575c6ef122a06d24c430e57d3694e30bea488ce4110",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "independent_suite": {
+        "seed": 2026120307,
+        "cases": 1800,
+        "passed": 1800
+      }
+    }
+  ]
+}

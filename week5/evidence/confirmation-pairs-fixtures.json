@@ -1,0 +1,421 @@
+{
+  "judge": {
+    "image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  },
+  "screened": 24,
+  "excluded_prior_tasks": [
+    "3762",
+    "abc370_g",
+    "abc372_f",
+    "abc391_d",
+    "arc182_d"
+  ],
+  "rule": "Frozen failed initial program, two distinct failing official public inputs, first eight by task ID.",
+  "screen": {
+    "abc319_c": 2,
+    "abc324_f": 0,
+    "arc184_c": 1,
+    "abc376_g": 0,
+    "arc186_c": 0,
+    "arc186_d": 0,
+    "arc186_e": 1,
+    "arc188_d": 1,
+    "3638": 0,
+    "arc195_d": 0,
+    "abc320_c": 1,
+    "abc335_c": 1,
+    "abc374_d": 2,
+    "abc400_g": 0,
+    "abc327_e": 2,
+    "abc350_e": 1,
+    "abc382_g": 0,
+    "3687": 0,
+    "abc390_f": 1,
+    "abc367_g": 2,
+    "abc375_b": 2,
+    "abc392_d": 0,
+    "arc183_d": 2,
+    "arc194_a": 2
+  },
+  "cases": [
+    {
+      "id": "abc319_c",
+      "batch": "week5-first19",
+      "sha256": "1ab7b30949712d4c29d1b9f8964ca547ba0fabf997041bbfc6ecd427085ade06",
+      "baseline_sha256": "5dc417375d81502b7dc52483f5a08e03534a56ecaed8690cbb4fe29cece5ee0a",
+      "options": [
+        {
+          "key": 1,
+          "focus": "公开样例 1",
+          "input": "3 1 9\n2 5 6\n2 7 1\n",
+          "expected": "0.666666666666666666666666666667\n",
+          "archived": "wrong answer",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "abc319_c",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "5dc417375d81502b7dc52483f5a08e03534a56ecaed8690cbb4fe29cece5ee0a",
+            "dataset_sha256": "cf417391c1cd9b196ff3c26aa2378ba6b27fc331da021c0e83e732443b8c736a",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        },
+        {
+          "key": 2,
+          "focus": "公开样例 2",
+          "input": "7 7 6\n8 6 8\n7 7 6\n",
+          "expected": "0.004982363315696649029982363316\n",
+          "archived": "wrong answer",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "abc319_c",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "5dc417375d81502b7dc52483f5a08e03534a56ecaed8690cbb4fe29cece5ee0a",
+            "dataset_sha256": "deeb84c17f28edf1885a52fdd5a93b3b61d8ff10a414d3a740ac552ab023c71a",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "abc327_e",
+      "batch": "week5-first19",
+      "sha256": "21e0a88a6d5cce82f12ff0e60564353b5879b20c9237ca916079986551d78f76",
+      "baseline_sha256": "fcae4dfee6bb496a15f22d1043f2f3d9fca8714a0370fd0c12558af04142759c",
+      "options": [
+        {
+          "key": 1,
+          "focus": "公开样例 1",
+          "input": "3\n1000 600 1200\n",
+          "expected": "256.735020470879931\n",
+          "archived": "wrong answer",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "abc327_e",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "fcae4dfee6bb496a15f22d1043f2f3d9fca8714a0370fd0c12558af04142759c",
+            "dataset_sha256": "f5fc90693149c8ffabd0a640c015f410bbb89e794b868813b530859645e2d438",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        },
+        {
+          "key": 2,
+          "focus": "公开样例 2",
+          "input": "3\n600 1000 1200\n",
+          "expected": "261.423219407873376\n",
+          "archived": "wrong answer",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "abc327_e",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "fcae4dfee6bb496a15f22d1043f2f3d9fca8714a0370fd0c12558af04142759c",
+            "dataset_sha256": "6b4898ccf55bf03e8234f18ecc9edc59141f45dfbf4c8acb1fd024095404a985",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "abc367_g",
+      "batch": "week5-full-test",
+      "sha256": "948d8c7c74d5467875da4a282ba840b72d8d8cb48d472c9a0ba02c5b7b01ee6c",
+      "baseline_sha256": "4291d6ec56d1c17ab016167412a1d110ace505d3e4fa8defd7c2e604b38e42a5",
+      "options": [
+        {
+          "key": 1,
+          "focus": "公开样例 1",
+          "input": "3 2 2\n1 2 3\n",
+          "expected": "14\n",
+          "archived": "runtime error",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "abc367_g",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -4,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "4291d6ec56d1c17ab016167412a1d110ace505d3e4fa8defd7c2e604b38e42a5",
+            "dataset_sha256": "e4dc9e71c1bcdd3b61f46600038a76da121fd45e4aed0e7efc1e95f9dc0331f0",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        },
+        {
+          "key": 2,
+          "focus": "公开样例 2",
+          "input": "10 5 3\n100 100 100 100 100 100 100 100 100 100\n",
+          "expected": "252000000\n",
+          "archived": "runtime error",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "abc367_g",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -4,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "4291d6ec56d1c17ab016167412a1d110ace505d3e4fa8defd7c2e604b38e42a5",
+            "dataset_sha256": "c7c0a6cdc42be108e560340af92e4d1fb8574aaa71f068db2b6f50c707fbcaab",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "abc374_d",
+      "batch": "week5-first19",
+      "sha256": "23d99df784e83ad38f3358a9b98594dd330dbf3f3b72ba7878eee0453a9ff62b",
+      "baseline_sha256": "c4d8fae816d1748ea9894f78b94206f652ea45c3e8a2185b5e74da4864eda119",
+      "options": [
+        {
+          "key": 1,
+          "focus": "公开样例 1",
+          "input": "3 2 1\n1 3 2 1\n0 2 0 0\n3 0 2 0\n",
+          "expected": "6.44317475868633722080\n",
+          "archived": "wrong answer",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "abc374_d",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "c4d8fae816d1748ea9894f78b94206f652ea45c3e8a2185b5e74da4864eda119",
+            "dataset_sha256": "13003320b0829e17e930d5289744e728b70e10aeaa5f1c76f83801aff698eba2",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        },
+        {
+          "key": 2,
+          "focus": "公开样例 2",
+          "input": "2 1 1\n0 0 10 10\n0 2 2 0\n",
+          "expected": "20.97056274847714058517\n",
+          "archived": "wrong answer",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "abc374_d",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "c4d8fae816d1748ea9894f78b94206f652ea45c3e8a2185b5e74da4864eda119",
+            "dataset_sha256": "a91744acb31c752c0237e0742a2e110a49b8cccaafefc616239b427bef320560",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "abc375_b",
+      "batch": "week5-full-test",
+      "sha256": "9cae1062023ba388310423e8dfa2247d0d79ff82b5c2659c81afb8bad32bebb4",
+      "baseline_sha256": "ebfb429d347c3a211783716c4fd8dfe7a1e3c381d6db5ce3865ce7735337303d",
+      "options": [
+        {
+          "key": 1,
+          "focus": "公开样例 1",
+          "input": "2\n1 2\n-1 0\n",
+          "expected": "6.06449510224597979401\n",
+          "archived": "wrong answer",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "abc375_b",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "ebfb429d347c3a211783716c4fd8dfe7a1e3c381d6db5ce3865ce7735337303d",
+            "dataset_sha256": "eb6ffaf2780b362ce170659efc1a640692717a9edab19537e904ae3c85787ae9",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        },
+        {
+          "key": 2,
+          "focus": "公开样例 2",
+          "input": "7\n-14142 13562\n-17320 50807\n-22360 67977\n24494 89742\n-26457 51311\n28284 27124\n31622 77660\n",
+          "expected": "384694.57587932075868509383\n",
+          "archived": "wrong answer",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "abc375_b",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "ebfb429d347c3a211783716c4fd8dfe7a1e3c381d6db5ce3865ce7735337303d",
+            "dataset_sha256": "593a1e1b3b9595b10d7543ee35c9e7f758d588bd7132afb1cddffdb74408cc68",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "arc183_d",
+      "batch": "week5-full-test",
+      "sha256": "b904a7bd3a0de3207388a1deb42c3060644def94ac14410701c5f9e1f6b9eefc",
+      "baseline_sha256": "76bd84b9399a6a2da325dd3948adf6d9c48b7383f95dcf9b1094e3b5163b2756",
+      "options": [
+        {
+          "key": 1,
+          "focus": "公开样例 1",
+          "input": "4\n1 2\n3 4\n2 3\n",
+          "expected": "4 1\n2 3\n",
+          "archived": "wrong answer",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "arc183_d",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "76bd84b9399a6a2da325dd3948adf6d9c48b7383f95dcf9b1094e3b5163b2756",
+            "dataset_sha256": "50c72c1e54f5a220561abf8a8bc5f9d9f3afc02dab7f56b487cae6f871d2940c",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        },
+        {
+          "key": 2,
+          "focus": "公开样例 2",
+          "input": "8\n1 2\n3 4\n5 6\n7 8\n2 3\n1 5\n1 7\n",
+          "expected": "4 8\n7 6\n5 3\n2 1\n",
+          "archived": "wrong answer",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "arc183_d",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "76bd84b9399a6a2da325dd3948adf6d9c48b7383f95dcf9b1094e3b5163b2756",
+            "dataset_sha256": "c5e9923a6e4ef268c497e1304d9a0b6d91ea04db3999a0cc09914f3fea1c53a4",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "arc194_a",
+      "batch": "week5-full-test",
+      "sha256": "5b4003ad19bc4d1c23fac2ab7b8b2ae3ee32272a69588db3a362400838bebef0",
+      "baseline_sha256": "36c413dbe5aeb7baa69e16da2f65dae9e78a2c56e04cd515c8e26bbb85fa91cb",
+      "options": [
+        {
+          "key": 1,
+          "focus": "公开样例 1",
+          "input": "6\n3 -1 -4 5 -9 2",
+          "expected": "8",
+          "archived": "runtime error",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "arc194_a",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -4,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "36c413dbe5aeb7baa69e16da2f65dae9e78a2c56e04cd515c8e26bbb85fa91cb",
+            "dataset_sha256": "7501d14af980425da9392f5349acc03ea6b1522898e807f593e3efd33c467c56",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        },
+        {
+          "key": 2,
+          "focus": "公开样例 2",
+          "input": "1\n-1",
+          "expected": "-1",
+          "archived": "runtime error",
+          "reference_proof": "预期输出取自原题，此样例在固定 Linux 判题器上单独复现了初稿失败。",
+          "receipt": {
+            "task_id": "arc194_a",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -4,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "36c413dbe5aeb7baa69e16da2f65dae9e78a2c56e04cd515c8e26bbb85fa91cb",
+            "dataset_sha256": "03eee906c83d1e70a4e5e78b268caff77fcc2fb7ccd06dbe5d5f9076be2ead98",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+candidates/**/*.py text eol=lf
+evidence/confirmation-pairs-*.json -text
+evidence/counterexample-formal-repairs.json -text
+evidence/gated-reference-results.json -text
+evidence/selective-repair-results.json -text
+evidence/second-revision-*.json -text

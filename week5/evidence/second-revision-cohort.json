@@ -1,0 +1,130 @@
+{
+  "model": "qwen3.5-plus",
+  "temperature": 0,
+  "max_tokens": 8200,
+  "split_sha256": "695d131c1f32f9595282da3cf07800f40827b1e7fc130d8e9c91f9d85081c607",
+  "selection": "12 AtCoder training-split tasks with self-contained independent small-input oracles; purposive sample.",
+  "protocol": "Fresh initial submission; both arms see same initial program and first failing development input and expected output. Only diagnosed sees observed failure details and repair directions. With no observed failure both arms still revise once. Independent holdouts and full Linux verdicts are opened only after all generations are fixed. All tasks remain in denominator.",
+  "tasks": [
+    {
+      "id": "abc308_e",
+      "sha256": "ffc02fbcad0af1e7a4715dd71734f052de590d31bc5055d07afcc9c64b9e1ac6",
+      "difficulty": "hard",
+      "prompt_sha256": "48e62e25e02c21aa5df493a97c1336b729e8033ee69c0d202fa10da1548d3c47",
+      "dev_sha256": "fb11e1a39f747059ee26aab88550db41e74737b4cc796d87b01adadaebf454ca",
+      "held_sha256": "9ba9b327389b0056d19b7982b3bfc436dede2f72cfebe5ac49ee1e55735e9e4f",
+      "development": 13,
+      "independent_holdout": 10
+    },
+    {
+      "id": "abc312_f",
+      "sha256": "e9eb7bcd17cd22c059bbb0e6532c001b85e3b8eacf8fb34a458b43a53ae63f36",
+      "difficulty": "hard",
+      "prompt_sha256": "57d088aa058a82e791415c6479a9fa62548fef17392d64a5eb2a10e950c1302c",
+      "dev_sha256": "87605f3c909b1b048710ea87b1e5e74c5f362f5108327dbe7458a45483682aeb",
+      "held_sha256": "a7cc7298ec4ac93d129e924d7c5c3c12883b4586b60b44a9b1deb0797e44e114",
+      "development": 13,
+      "independent_holdout": 10
+    },
+    {
+      "id": "abc342_e",
+      "sha256": "c0c7533d3370fd21bdc11634ab49d28ec60103dda14567a7424a95a6dac26841",
+      "difficulty": "hard",
+      "prompt_sha256": "854b1f80a1dbeff1aff7ebbfa4297aab207d8be26bd86043e3bce1aec6b2799a",
+      "dev_sha256": "51d1f46ab88935644d9d0f946ff27b3dd4d275be7172e7993f5822e811dd96dd",
+      "held_sha256": "adf8764a21aa34565d7473754ba2ab16ebf148dc6f00ae32b46e77aab02fb4b6",
+      "development": 13,
+      "independent_holdout": 10
+    },
+    {
+      "id": "abc344_d",
+      "sha256": "27f9f13b4c789fe0306a5a9d4052a35c373a9862da027bf4e9fad6caa0cee8a4",
+      "difficulty": "hard",
+      "prompt_sha256": "7140ccac6ff37cc9f13de58131733f73ba47ce6eb3e057b3a809f90a92a84516",
+      "dev_sha256": "fc5a9876151c7d6807eee758971ea7270f40d538e4446b5ee309d3be52a74f12",
+      "held_sha256": "7681beb905efe325411cf4b3fc74e18642bf9eb02fa3f69aa5d8a7b1b509723e",
+      "development": 13,
+      "independent_holdout": 10
+    },
+    {
+      "id": "abc349_e",
+      "sha256": "063e281605eca558d6ee5b942b8a63d4998f1c3a2dbdceae8536a4253919f6fa",
+      "difficulty": "hard",
+      "prompt_sha256": "2bde3ed89fef5f6fe3303879bad56956616b9de91c14b23dd91b415efba8c219",
+      "dev_sha256": "3e51b21f655a81c62b985605cab8d089d62c81dc970af5ed1d7ea9805ca0c1ad",
+      "held_sha256": "1abc446ae2f9966da596f4b9bd2dfb276e9e5e120f5bda9c6beec494ffdcc91c",
+      "development": 12,
+      "independent_holdout": 10
+    },
+    {
+      "id": "abc354_e",
+      "sha256": "5a0f98294b0e3644a2cdb8af9c5d29cef435124908934c975a9ee51e1f3f478b",
+      "difficulty": "hard",
+      "prompt_sha256": "bf6556605cf58922fa6fc1a7c283851718087296807bef98551b5bf228e26665",
+      "dev_sha256": "ba245cf202f9a32acd43fcbc314a762d6f82eee1c256c6f48ba80ce7bf13c11c",
+      "held_sha256": "6b6272a86d434bcad0db4215e17dff9a4a9e93c08b3d8da650bea95c4772821e",
+      "development": 12,
+      "independent_holdout": 10
+    },
+    {
+      "id": "abc365_d",
+      "sha256": "e36f0cfb9de1e62e3028566daa1610e0a50dc23fcd14374a7de01c09794dd721",
+      "difficulty": "medium",
+      "prompt_sha256": "b300a85e1e4aa8d23ef50efe797c6f0deeffaf0edf85399f88853f7b183f5215",
+      "dev_sha256": "ac162ead0cfce316291ad27e9de21f4aa1b18557ed91edf9110f1f59e9730ad5",
+      "held_sha256": "a2c36a7baba1e8934d116d1e0f67ce80ec446f02d321836127f59ce57f8d61d0",
+      "development": 14,
+      "independent_holdout": 11
+    },
+    {
+      "id": "abc370_d",
+      "sha256": "79099f495667d26d15b8b08185eba64373b2fb4377339cfffb61b3566edacab4",
+      "difficulty": "medium",
+      "prompt_sha256": "a8f0ac20e546079a0b86c4b1f3fb3a7121e6b28671c7e7e88a960604f4ff20d1",
+      "dev_sha256": "cada01bb2ec329e65c66fa8616c757ea406a952c2219aded4545031ad79c6b03",
+      "held_sha256": "06a60e1e5ea3b874a3c046005296985c567eb23477890b137df09bf1d2e06bce",
+      "development": 14,
+      "independent_holdout": 11
+    },
+    {
+      "id": "abc372_g",
+      "sha256": "050a1159aeeac27a3b67160abbb8f183b4deda2e6bd2176907092d7b56da3595",
+      "difficulty": "hard",
+      "prompt_sha256": "494e401513fff55cdb6ae153709020ce9c31867acc5d05ee0d402db77590e13a",
+      "dev_sha256": "a6c0b3888d831ce3f4acce1d83b1843e934a431d03b6ddde0d3e9b53d5a9b3f8",
+      "held_sha256": "79a999231c5de99adfb83eb34855203ac6801fc5abb722fcfb92df5c9a9710a7",
+      "development": 13,
+      "independent_holdout": 11
+    },
+    {
+      "id": "abc380_f",
+      "sha256": "445da44cbd03d182b05ec03d7cc266a745d1632d46c35a2419d4131e8dbd0e4e",
+      "difficulty": "hard",
+      "prompt_sha256": "42d3366503ce7599ff1f0c603538bebfef3db3841fbca2c6a0b2730fab5b65e5",
+      "dev_sha256": "6c8f51f90a7398c9d061b0b3941af8e54aaac19fe3f5dc43c22234e76bee28b2",
+      "held_sha256": "edbc44bf0b709b04ce55f60f69c8ae5fe9e0b328b7a7ae93c3943ee0762e1e50",
+      "development": 13,
+      "independent_holdout": 10
+    },
+    {
+      "id": "abc388_d",
+      "sha256": "02cf30cfbd97b25e95e7faed6a0d1c85623148e9aa6089bfcaa759dfe01c6d40",
+      "difficulty": "medium",
+      "prompt_sha256": "96afa78fd7f4d37a69ad56e8ad3d2dbb42b734ea0e5aef466671752d30fc501c",
+      "dev_sha256": "24b2e1d8b1ea83161b42e19f2de5451cb44a304b79937f1087e6ffdf1aff33ef",
+      "held_sha256": "24234858d0e5158aa6aae4f2b635e3f311438db320c4729a3edf94ddedce403c",
+      "development": 13,
+      "independent_holdout": 10
+    },
+    {
+      "id": "abc388_g",
+      "sha256": "f690a945b6c8c974dd48bbf8f137e4cb24d6dd4817f1513307b7f2a67d68f999",
+      "difficulty": "hard",
+      "prompt_sha256": "ea02359a7af2470d27d8529801b95d9aae94d59df1ee3faa6e7d602b9a169041",
+      "dev_sha256": "d09cb121810aa1d55fdcb6c797f3bd5e7c6fc42b79017bdc0d56e1bafd455ce9",
+      "held_sha256": "a3dfa2627db08251fbba236ccbc3340102b5871a66a67f8c31cfaf9c328aaa20",
+      "development": 12,
+      "independent_holdout": 10
+    }
+  ]
+}

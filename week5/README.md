@@ -4,13 +4,22 @@
 
 | 验收项 | 完成情况 | 回执 |
 | --- | --- | --- |
-| 数据接入和正式判分 | 编程测试集 86/86 道完成完整测试组判分，最终 75 道通过 | [前 19 题](evidence/first19-official-results.json) · [后 67 题](evidence/remaining-67-official-results.json) |
+| 数据接入和正式判分 | 固定测试集首轮通过 75/86。四份参考修订分别通过完整正式复判，按替换后的版本累计通过 **79/86** | [首轮前 19 题](evidence/first19-official-results.json) · [首轮后 67 题](evidence/remaining-67-official-results.json) · [两份反例修订](evidence/counterexample-formal-repairs.json) · [两份分流修订](evidence/gated-reference-results.json) |
 | 原生 Skill 与人工引导 | 原生 Skill 编排和十题配对完成。无结构提示 5/10，完整结构和签名模板均为 10/10 | [十题汇总](evidence/paired-summary.json) · [消融](evidence/signature-ablation-summary.json) · [案例 6](evidence/dynamic-case6.json) |
 | 结构检索与适用性 | 新十题的四组对照中，完整结构和模板均为 4/10，开启执行前校验后均为 5/10。加两条额外输入后，两组均从 4/12 升至 7/12 | [结构检索](evidence/structure-control-results.json) · [适用性](evidence/applicability-comparison.json) · [新题四组](evidence/prospective-structure-results.json) |
 | 递归、独立验收与回退 | 两道进化案例的人工确认由 4 次降至 0 次。四个故障候选被拦截，合格对照成功晋升 | [递归进化](evidence/recursive-evolution-results.json) · [回退](evidence/rollback-stress-results.json) |
 | 成本与负结果 | 简短规则与完整示例通过数相同，提示词 token 减少 28.1%。基线复用使 24 次调用降至 12 次。新题正式复判仅 1/10 道修订通过 | [成本](evidence/prospective-structure-results.json) · [正式复判](evidence/prospective-structure-official.json) |
 
 [详细复盘与各项实验口径](results.md)
+
+## 后续两组对照
+
+| 问题 | 实验结果 | 证据 |
+| --- | --- | --- |
+| 人需要每题确认反例吗？ | 七题中逐题确认耗时 103.16 秒，通过 1/7。改为自动选例、遇到歧义先复查程序实际输出，七题均无需询问，复用同一提示下的候选后正式复判仍为 1/7。 | [人工选择及配对结果](evidence/confirmation-pairs-results.json) · [自动分流及正式复判](evidence/selective-repair-results.json) |
+| 给模型一次重写机会，能多修好几道新题？ | 另选 12 道与原测试集无重合的训练划分题。初稿、直接重写、带执行诊断重写均通过相同的 9/12；两种修订各新增 0 题、回归 0 题。 | [入组清单](evidence/second-revision-cohort.json) · [逐题三组正式判分](evidence/second-revision-results.json) |
+
+在本目录运行 `python verify_followup.py` 即可从回执重算上述三项结果并核对 37 份候选的 SHA-256，无需密钥。要实际重判某份新题程序，配置下文的 Docker 镜像与 `WEEK5_LCB_CHECKOUT`，运行 `python verify_followup.py --task abc312_f --arm diagnosed --data-dir <原始题目JSON目录>`。目录须包含与清单指纹一致的 `abc312_f.json`。[四份参考程序](candidates/reference) · [十二题实验的冻结程序](candidates/second-revision) · [独立检查生成器](second_revision_probes.py)
 
 ## 项目入口与启动
 

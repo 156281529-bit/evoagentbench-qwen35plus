@@ -1,0 +1,317 @@
+{
+  "model": "qwen3.5-plus",
+  "judge": {
+    "image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  },
+  "cohort_sha256": "96448ae5a333b18085e70e2659563170d2731c872b2ec7d6a9c4c49f41ffab94",
+  "prompt_hashes": {
+    "abc319_c": [
+      "850d4ea4ead8da929a62ce59f1a416dde324951a4528ffa6a7dc6a855fc318e4",
+      "9be978502aa753d30c29eecdb1991802f79bcf0166ec622129f660e206f24abf"
+    ],
+    "abc327_e": [
+      "b67ca3a0b40d92601414d74917e1a6976be0118266124cb57a2e2cc8c81e2b8f",
+      "9060d75e6e0f4e740929cc33239c10e4660d8149607a42330b9b654e33573f80"
+    ],
+    "abc367_g": [
+      "5c520b66c5920b5d404f3995dd338e577bf68b5138f4dcfaf23e3934f96d0a0a",
+      "e54e0208b43e690542979a2c30b5683dec51eee6e876c9c313e3c51df8e578d8"
+    ],
+    "abc374_d": [
+      "fa12d3e5adc3ec903575d5ea1b63b50a97de95c13e92fad1cdfca951d7567029",
+      "9bac4030fcfcca1510572563835f2599fb806ca6a907e62b2e746af7c540b89f"
+    ],
+    "abc375_b": [
+      "96544c6de5d471033ea1f633ffc0db32e0629775b3ce0ea17513db76a3135b73",
+      "c51b1f12e7a7efa72beccb71200d5e8bb9083f91e77d41cb90095f8bb90cc06b"
+    ],
+    "arc183_d": [
+      "46bd7901867e70bb9ce9d5f696d70cf2462ae6f2c265947644f9986ce8a267cd",
+      "121139f96280d7f8f43974ee23e94bb8fdec69727b6516da7814406086900360"
+    ],
+    "arc194_a": [
+      "dc80bd00077fbb482230ce67336e587cb8591db4b08e29ed8dd1448525e1756d",
+      "8944b517f75ef6aa61ee113f5cf8b410e1261c47b8e3d2f4c82df363604fcf6e"
+    ]
+  },
+  "protocol": "Automatic first evidence. Consult only on unresolved public diagnosis. Reuse exact archived proposals and formally judge them in this run.",
+  "cases": [
+    {
+      "id": "abc319_c",
+      "trials": {
+        "1": {
+          "state": "judged",
+          "reused": true,
+          "candidate_sha256": "66bf8aead73e89a1e7dbd0577b832c846065f339f84b4a1bfba70f83b3063911",
+          "prompt_sha256": "850d4ea4ead8da929a62ce59f1a416dde324951a4528ffa6a7dc6a855fc318e4",
+          "official": {
+            "task_id": "abc319_c",
+            "stage": "revision",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 15,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "66bf8aead73e89a1e7dbd0577b832c846065f339f84b4a1bfba70f83b3063911",
+            "dataset_sha256": "1ab7b30949712d4c29d1b9f8964ca547ba0fabf997041bbfc6ecd427085ade06",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      },
+      "action": {
+        "kind": "repair",
+        "evidence_key": 1,
+        "human_actions": 0,
+        "responseWaitMs": 0,
+        "basis": "consistent_public_failure"
+      }
+    },
+    {
+      "id": "abc327_e",
+      "trials": {
+        "1": {
+          "state": "judged",
+          "reused": true,
+          "candidate_sha256": "ec78d848536d0cfdad0f3737993018b0f6f3c981fba56e979b2fe19015be4fc1",
+          "prompt_sha256": "b67ca3a0b40d92601414d74917e1a6976be0118266124cb57a2e2cc8c81e2b8f",
+          "official": {
+            "task_id": "abc327_e",
+            "stage": "revision",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 15,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "ec78d848536d0cfdad0f3737993018b0f6f3c981fba56e979b2fe19015be4fc1",
+            "dataset_sha256": "21e0a88a6d5cce82f12ff0e60564353b5879b20c9237ca916079986551d78f76",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      },
+      "action": {
+        "kind": "repair",
+        "evidence_key": 1,
+        "human_actions": 0,
+        "responseWaitMs": 0,
+        "basis": "consistent_public_failure"
+      }
+    },
+    {
+      "id": "abc367_g",
+      "trials": {
+        "1": {
+          "state": "judged",
+          "reused": true,
+          "candidate_sha256": "1a09216964950b52288e56eca1fd1ab6cf753b84db815c64731e3a0da0bb94a7",
+          "prompt_sha256": "5c520b66c5920b5d404f3995dd338e577bf68b5138f4dcfaf23e3934f96d0a0a",
+          "official": {
+            "task_id": "abc367_g",
+            "stage": "revision",
+            "status": "failed",
+            "passed": 1,
+            "groups_evaluated": 2,
+            "groups_available": 21,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "1a09216964950b52288e56eca1fd1ab6cf753b84db815c64731e3a0da0bb94a7",
+            "dataset_sha256": "948d8c7c74d5467875da4a282ba840b72d8d8cb48d472c9a0ba02c5b7b01ee6c",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      },
+      "action": {
+        "kind": "repair",
+        "evidence_key": 1,
+        "human_actions": 0,
+        "responseWaitMs": 0,
+        "basis": "consistent_public_failure"
+      }
+    },
+    {
+      "id": "abc374_d",
+      "trials": {
+        "1": {
+          "state": "judged",
+          "reused": true,
+          "candidate_sha256": "81efe6be1970d13706d10c0c6ad8f65668ed86f16431027b23cde1c2614abea9",
+          "prompt_sha256": "fa12d3e5adc3ec903575d5ea1b63b50a97de95c13e92fad1cdfca951d7567029",
+          "official": {
+            "task_id": "abc374_d",
+            "stage": "revision",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 44,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "81efe6be1970d13706d10c0c6ad8f65668ed86f16431027b23cde1c2614abea9",
+            "dataset_sha256": "23d99df784e83ad38f3358a9b98594dd330dbf3f3b72ba7878eee0453a9ff62b",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      },
+      "action": {
+        "kind": "repair",
+        "evidence_key": 1,
+        "human_actions": 0,
+        "responseWaitMs": 0,
+        "basis": "consistent_public_failure"
+      }
+    },
+    {
+      "id": "abc375_b",
+      "trials": {
+        "1": {
+          "state": "judged",
+          "reused": true,
+          "candidate_sha256": "da0f7e9a84865f2004a3682768e3ddf9609efc8a9ec4144975f766b6d3261331",
+          "prompt_sha256": "96544c6de5d471033ea1f633ffc0db32e0629775b3ce0ea17513db76a3135b73",
+          "official": {
+            "task_id": "abc375_b",
+            "stage": "revision",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 14,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "da0f7e9a84865f2004a3682768e3ddf9609efc8a9ec4144975f766b6d3261331",
+            "dataset_sha256": "9cae1062023ba388310423e8dfa2247d0d79ff82b5c2659c81afb8bad32bebb4",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      },
+      "action": {
+        "kind": "repair",
+        "evidence_key": 1,
+        "human_actions": 0,
+        "responseWaitMs": 0,
+        "basis": "consistent_public_failure"
+      }
+    },
+    {
+      "id": "arc183_d",
+      "trials": {
+        "1": {
+          "state": "judged",
+          "reused": true,
+          "candidate_sha256": "a3dd92fcc3e77d426cff13d53884c6e32ed433e0098f92265f77d637cc21f322",
+          "prompt_sha256": "46bd7901867e70bb9ce9d5f696d70cf2462ae6f2c265947644f9986ce8a267cd",
+          "official": {
+            "task_id": "arc183_d",
+            "stage": "revision",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 29,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "a3dd92fcc3e77d426cff13d53884c6e32ed433e0098f92265f77d637cc21f322",
+            "dataset_sha256": "b904a7bd3a0de3207388a1deb42c3060644def94ac14410701c5f9e1f6b9eefc",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      },
+      "action": {
+        "kind": "repair",
+        "evidence_key": 1,
+        "human_actions": 0,
+        "responseWaitMs": 0,
+        "basis": "required_output_missing",
+        "public_traces": [
+          {
+            "observed_output": "",
+            "observed_error": "Wrong answer: mismatched output length",
+            "task_id": "arc183_d",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "76bd84b9399a6a2da325dd3948adf6d9c48b7383f95dcf9b1094e3b5163b2756",
+            "dataset_sha256": "50c72c1e54f5a220561abf8a8bc5f9d9f3afc02dab7f56b487cae6f871d2940c",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          },
+          {
+            "observed_output": "",
+            "observed_error": "Wrong answer: mismatched output length",
+            "task_id": "arc183_d",
+            "stage": "baseline",
+            "status": "failed",
+            "passed": 0,
+            "groups_evaluated": 1,
+            "groups_available": 1,
+            "error_code": -2,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "76bd84b9399a6a2da325dd3948adf6d9c48b7383f95dcf9b1094e3b5163b2756",
+            "dataset_sha256": "c5e9923a6e4ef268c497e1304d9a0b6d91ea04db3999a0cc09914f3fea1c53a4",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arc194_a",
+      "trials": {
+        "1": {
+          "state": "judged",
+          "reused": true,
+          "candidate_sha256": "dbbfeb782b7f5342198d4812e0a99aaa8e61c2ae92ce2469efe7794c8b1eddaa",
+          "prompt_sha256": "dc80bd00077fbb482230ce67336e587cb8591db4b08e29ed8dd1448525e1756d",
+          "official": {
+            "task_id": "arc194_a",
+            "stage": "revision",
+            "status": "accepted",
+            "passed": 43,
+            "groups_evaluated": 43,
+            "groups_available": 43,
+            "error_code": null,
+            "judge_platform": "Linux",
+            "judge_python": "3.12.16",
+            "candidate_sha256": "dbbfeb782b7f5342198d4812e0a99aaa8e61c2ae92ce2469efe7794c8b1eddaa",
+            "dataset_sha256": "5b4003ad19bc4d1c23fac2ab7b8b2ae3ee32272a69588db3a362400838bebef0",
+            "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+            "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+          }
+        }
+      },
+      "action": {
+        "kind": "repair",
+        "evidence_key": 1,
+        "human_actions": 0,
+        "responseWaitMs": 0,
+        "basis": "consistent_public_failure"
+      }
+    }
+  ],
+  "summary": {
+    "tasks": 7,
+    "human_actions": 0,
+    "awaiting_review": 0,
+    "reused": 7,
+    "model_requests": 0,
+    "formal_verdicts": 7,
+    "formal_passed": 1
+  }
+}

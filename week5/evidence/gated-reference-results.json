@@ -1,0 +1,188 @@
+{
+  "judge": {
+    "image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  },
+  "source_report_sha256": "e81849d02ebce5e72a6ab807540c92ffed656ae5cd7502104e42ee13277a050a",
+  "design": "retrospective; one AI-assisted reference option for two known tasks; no new Qwen generation",
+  "cases": [
+    {
+      "id": "abc372_f",
+      "before_official": {
+        "task_id": "abc372_f",
+        "stage": "revision",
+        "status": "failed",
+        "passed": 3,
+        "groups_evaluated": 4,
+        "groups_available": 28,
+        "error_code": -3,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "c6e90a610dafb9f614cfae94307867bd2f7adff999d7456769613608dcb6cc0e",
+        "dataset_sha256": "0bd80545ce8bfefe114538cbe43d54bd1356ffc1aaa1a0dbab6ec16ac340cc1d",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "initial_gate": {
+        "task_id": "abc372_f",
+        "stage": "revision",
+        "status": "failed",
+        "passed": 0,
+        "groups_evaluated": 1,
+        "groups_available": 1,
+        "error_code": -3,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "c6e90a610dafb9f614cfae94307867bd2f7adff999d7456769613608dcb6cc0e",
+        "dataset_sha256": "9bf4d372a9efdcb0e2329883989123b104ed8044f9d7f35aac537580d6808886",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "route": "assisted_repair",
+      "recipe": "compress the advancing state on a cycle",
+      "candidate_gate": {
+        "task_id": "abc372_f",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 45,
+        "groups_evaluated": 45,
+        "groups_available": 45,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "fd9912ad5ea3919753b389c66a66e516f2008877f3893c81f81e1e89cd886773",
+        "dataset_sha256": "140508f65c7f5362bdf9ded25ba871f273ff2005fe7232f9c0b5a95d595de202",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "gate_groups": {
+        "known_counterexamples": 2,
+        "public": 3,
+        "oracle": 40
+      },
+      "after_official": {
+        "task_id": "abc372_f",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 28,
+        "groups_evaluated": 28,
+        "groups_available": 28,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "fd9912ad5ea3919753b389c66a66e516f2008877f3893c81f81e1e89cd886773",
+        "dataset_sha256": "0bd80545ce8bfefe114538cbe43d54bd1356ffc1aaa1a0dbab6ec16ac340cc1d",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    },
+    {
+      "id": "abc370_g",
+      "before_official": {
+        "task_id": "abc370_g",
+        "stage": "revision",
+        "status": "failed",
+        "passed": 0,
+        "groups_evaluated": 1,
+        "groups_available": 29,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "aae83e5056650e9f12cd236afb9598a49481a341809d21c324d768e228f11eee",
+        "dataset_sha256": "fcc51ceea312e4033f973cd30a0de675825f1525187c13dcea47beee34932c94",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "initial_gate": {
+        "task_id": "abc370_g",
+        "stage": "revision",
+        "status": "failed",
+        "passed": 0,
+        "groups_evaluated": 1,
+        "groups_available": 1,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "aae83e5056650e9f12cd236afb9598a49481a341809d21c324d768e228f11eee",
+        "dataset_sha256": "55416e731b5e95d6382b58bdcbec2067877421671ec29846b9a9ef49bd066b41",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "route": "handoff",
+      "reason": "no vetted scalable reference candidate available"
+    },
+    {
+      "id": "arc182_d",
+      "before_official": {
+        "task_id": "arc182_d",
+        "stage": "revision",
+        "status": "failed",
+        "passed": 0,
+        "groups_evaluated": 1,
+        "groups_available": 28,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "7fbfaa9569b7667e41217d84f7de2c70e8b2190f99f6b94e78556b06d36ca9ea",
+        "dataset_sha256": "d3a846868b359d84185c12f4fa1bdfaeb633bf2965f517809e722ea70b42d856",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "initial_gate": {
+        "task_id": "arc182_d",
+        "stage": "revision",
+        "status": "failed",
+        "passed": 0,
+        "groups_evaluated": 1,
+        "groups_available": 1,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "7fbfaa9569b7667e41217d84f7de2c70e8b2190f99f6b94e78556b06d36ca9ea",
+        "dataset_sha256": "07825f2defa72f16d054268d3de6d8ee66f4ecbb423d67b22fd1376880d08c2e",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "route": "assisted_repair",
+      "recipe": "derive a legal-move invariant and compare with BFS",
+      "candidate_gate": {
+        "task_id": "arc182_d",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 45,
+        "groups_evaluated": 45,
+        "groups_available": 45,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "57d4f49a85c7b7e2b36ae5824f434da788dfbb839c244fbcdee495214e35f48c",
+        "dataset_sha256": "135eb7757368f51143aa24fa168419ce74206e75ad6edd445fdb7f7e5e769db7",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "gate_groups": {
+        "known_counterexamples": 2,
+        "public": 3,
+        "oracle": 40
+      },
+      "after_official": {
+        "task_id": "arc182_d",
+        "stage": "revision",
+        "status": "accepted",
+        "passed": 28,
+        "groups_evaluated": 28,
+        "groups_available": 28,
+        "error_code": null,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "57d4f49a85c7b7e2b36ae5824f434da788dfbb839c244fbcdee495214e35f48c",
+        "dataset_sha256": "d3a846868b359d84185c12f4fa1bdfaeb633bf2965f517809e722ea70b42d856",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      }
+    }
+  ],
+  "before_passed": 0,
+  "after_passed": 2,
+  "denominator": 3
+}
