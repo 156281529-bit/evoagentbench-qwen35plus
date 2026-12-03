@@ -10,6 +10,14 @@
 
 后端依赖提供方 SDK 的本机安装或授权 Maven 仓库。内部 JAR 未公开上传。框架运行依赖条件和启动兼容说明见后端 README。当前成果目录保留历史报告和证据，最新十条运行入口以上述固定名称项目为准。
 
+### 可编辑画布与原生 Skill 调度
+
+从前端 `/cases` 选择案例，点击「打开案例流程画布」。画布支持添加、删除、移动节点，课程后端接收完整的流程 JSON，检查参数来源和连线，并通过 RSI-Flow 注册和执行。后端构建需要课程 SDK 0.4.15，安装步骤见仓库 README。 [前端源码与启动说明](https://github.com/156281529-bit/rsi-data-platform/tree/b6612e4ae9fbbc71163d227eb3111870d3951f19) · [后端源码与启动说明](https://github.com/156281529-bit/rsi-data-spring-boot/tree/13702c4ee139f0b8f2ca2b771186409014467f67)
+
+Edge 验收使用案例 6（`arc186_d`）。默认图执行「运行原程序 → 匹配经验 → 运行修订 → 复核输出」。人工删除「匹配经验」并添加「生成摘要」后，引擎按新顺序完成四个节点。同一公开输入的原输出为 `3`，修订后为 `2`，符合期望。把「复核输出」提前到「运行修订」之前时，后端拒绝该图。 [实际请求与回执](https://github.com/156281529-bit/rsi-data-platform/blob/b6612e4ae9fbbc71163d227eb3111870d3951f19/docs/canvas-acceptance.json) · [Edge 截图](https://github.com/156281529-bit/rsi-data-platform/blob/b6612e4ae9fbbc71163d227eb3111870d3951f19/docs/canvas-acceptance.png)
+
+更新后的十条固定流程通过生产前端接口连续复跑三轮，每轮 10/10，取得 30 个独立调用号。 [逐条复跑回执](https://github.com/156281529-bit/rsi-data-spring-boot/blob/13702c4ee139f0b8f2ca2b771186409014467f67/case-workbench/canvas-regression.json)
+
 ---
 
 # 从失败轨迹到一次修订：累计十四道正式修复
