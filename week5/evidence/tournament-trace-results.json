@@ -1,0 +1,167 @@
+{
+  "judge": {
+    "image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  },
+  "original_sha": "5d6ba2a748d12cfb74fd4be989a29b353117c4ce8272ae4155586c75a4316552",
+  "fixed_sha": "a1a6f6ac3cc572f505b89c1ca804412f4b3f281d1a8d260ba0aebe219f1493b9",
+  "before": {
+    "task_id": "abc314_f",
+    "stage": "revision",
+    "status": "failed",
+    "passed": 0,
+    "groups_evaluated": 1,
+    "groups_available": 14,
+    "error_code": -2,
+    "judge_platform": "Linux",
+    "judge_python": "3.12.16",
+    "candidate_sha256": "5d6ba2a748d12cfb74fd4be989a29b353117c4ce8272ae4155586c75a4316552",
+    "dataset_sha256": "ad507a08b3835d549e6248b97e229ccda79bde6e77ba67b6b961b7882854eebe",
+    "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  },
+  "original_trace": {
+    "columns": [
+      "parent[3]",
+      "d[3]",
+      "d[parent[3]]"
+    ],
+    "rows": [
+      [
+        2,
+        831870295,
+        332748118
+      ],
+      [
+        2,
+        166374060,
+        332748118
+      ],
+      [
+        2,
+        499122178,
+        332748118
+      ]
+    ],
+    "receipt": {
+      "observed_output": "[[2,831870295,332748118],[2,166374060,332748118],[2,499122178,332748118]]\n",
+      "observed_error": "Wrong answer at output_line_idx=0: [[2,831870295,332748118],[2,166374060,332748118],[2,499122178,332748118]] != TRACE",
+      "observed_exception": null,
+      "task_id": "abc314_f",
+      "stage": "revision",
+      "status": "failed",
+      "passed": 0,
+      "groups_evaluated": 1,
+      "groups_available": 1,
+      "error_code": -2,
+      "judge_platform": "Linux",
+      "judge_python": "3.12.16",
+      "candidate_sha256": "2e2c1e70de577f392220ea95eb326560c083f2d0dfe1b3d0a8bb90c6cf5655d7",
+      "dataset_sha256": "c2d605627e8af47eb62e0fab6aea92669b681f9bbfbbf4c65fe350d0c9348035",
+      "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+      "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+    }
+  },
+  "fixed_trace": {
+    "columns": [
+      "parent[3]",
+      "d[3]",
+      "d[parent[3]]"
+    ],
+    "rows": [
+      [
+        2,
+        831870295,
+        332748118
+      ],
+      [
+        2,
+        831870295,
+        332748118
+      ],
+      [
+        2,
+        831870295,
+        332748118
+      ]
+    ],
+    "receipt": {
+      "observed_output": "[[2,831870295,332748118],[2,831870295,332748118],[2,831870295,332748118]]\n",
+      "observed_error": "Wrong answer at output_line_idx=0: [[2,831870295,332748118],[2,831870295,332748118],[2,831870295,332748118]] != TRACE",
+      "observed_exception": null,
+      "task_id": "abc314_f",
+      "stage": "revision",
+      "status": "failed",
+      "passed": 0,
+      "groups_evaluated": 1,
+      "groups_available": 1,
+      "error_code": -2,
+      "judge_platform": "Linux",
+      "judge_python": "3.12.16",
+      "candidate_sha256": "40a75f6bc4973c198e1042cdce1997780b0344c81ce8d9b6c3b4a6a8f3a36658",
+      "dataset_sha256": "c2d605627e8af47eb62e0fab6aea92669b681f9bbfbbf4c65fe350d0c9348035",
+      "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+      "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+    }
+  },
+  "A": {
+    "task_id": "abc314_f",
+    "stage": "revision",
+    "status": "accepted",
+    "passed": 1,
+    "groups_evaluated": 1,
+    "groups_available": 1,
+    "error_code": null,
+    "judge_platform": "Linux",
+    "judge_python": "3.12.16",
+    "candidate_sha256": "a1a6f6ac3cc572f505b89c1ca804412f4b3f281d1a8d260ba0aebe219f1493b9",
+    "dataset_sha256": "4083854100bfe8f0fa677c396ec5974bbd8824008eaca4156e1ab81752b92398",
+    "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  },
+  "B": {
+    "task_id": "abc314_f",
+    "stage": "revision",
+    "status": "accepted",
+    "passed": 1,
+    "groups_evaluated": 1,
+    "groups_available": 1,
+    "error_code": null,
+    "judge_platform": "Linux",
+    "judge_python": "3.12.16",
+    "candidate_sha256": "a1a6f6ac3cc572f505b89c1ca804412f4b3f281d1a8d260ba0aebe219f1493b9",
+    "dataset_sha256": "bed5ad691118013858fba19853f4cbfe4a6bed23b8cb3cc27037594bb3aa5320",
+    "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  },
+  "held": {
+    "task_id": "abc314_f",
+    "stage": "revision",
+    "status": "accepted",
+    "passed": 20,
+    "groups_evaluated": 20,
+    "groups_available": 20,
+    "error_code": null,
+    "judge_platform": "Linux",
+    "judge_python": "3.12.16",
+    "candidate_sha256": "a1a6f6ac3cc572f505b89c1ca804412f4b3f281d1a8d260ba0aebe219f1493b9",
+    "dataset_sha256": "de9767b1f5f31acf5afbabb0bbdee14039eb359c7e0f3c8538b98a43f8d26b0f",
+    "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  },
+  "official": {
+    "task_id": "abc314_f",
+    "stage": "revision",
+    "status": "accepted",
+    "passed": 14,
+    "groups_evaluated": 14,
+    "groups_available": 14,
+    "error_code": null,
+    "judge_platform": "Linux",
+    "judge_python": "3.12.16",
+    "candidate_sha256": "a1a6f6ac3cc572f505b89c1ca804412f4b3f281d1a8d260ba0aebe219f1493b9",
+    "dataset_sha256": "ad507a08b3835d549e6248b97e229ccda79bde6e77ba67b6b961b7882854eebe",
+    "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  }
+}

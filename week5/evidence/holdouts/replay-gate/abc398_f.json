@@ -1,0 +1,6 @@
+{
+  "question_id": "abc398_f",
+  "metadata": "{}",
+  "private_test_cases": "[]",
+  "public_test_cases": "[{\"input\": \"ABACBBAA\\n\", \"output\": \"ABACBBAABBCABA\"}, {\"input\": \"AACCCC\\n\", \"output\": \"AACCCCAA\"}, {\"input\": \"BACA\\n\", \"output\": \"BACAB\"}, {\"input\": \"CCCCBABBC\\n\", \"output\": \"CCCCBABBCBBABCCCC\"}, {\"input\": \"ACCCCBCCCB\\n\", \"output\": \"ACCCCBCCCBCCCCA\"}, {\"input\": \"BBACCAC\\n\", \"output\": \"BBACCACCABB\"}, {\"input\": \"CCBACCBBC\\n\", \"output\": \"CCBACCBBCCABCC\"}, {\"input\": \"AABBBB\\n\", \"output\": \"AABBBBAA\"}, {\"input\": \"AACBCBBCCA\\n\", \"output\": \"AACBCBBCCACCBBCBCAA\"}, {\"input\": \"ABCABBAA\\n\", \"output\": \"ABCABBAABBACBA\"}, {\"input\": \"CABAA\\n\", \"output\": \"CABAABAC\"}, {\"input\": \"BAA\\n\", \"output\": \"BAAB\"}, {\"input\": \"BBCB\\n\", \"output\": \"BBCBB\"}, {\"input\": \"AAACBCA\\n\", \"output\": \"AAACBCAAA\"}, {\"input\": \"BBACAB\\n\", \"output\": \"BBACABB\"}, {\"input\": \"CBAACBBBBB\\n\", \"output\": \"CBAACBBBBBCAABC\"}, {\"input\": \"CCACABBB\\n\", \"output\": \"CCACABBBACACC\"}, {\"input\": \"CACCBBBC\\n\", \"output\": \"CACCBBBCCAC\"}, {\"input\": \"ABBBAACBCA\\n\", \"output\": \"ABBBAACBCAABBBA\"}, {\"input\": \"ABBBBCACCCC\\n\", \"output\": \"ABBBBCACCCCACBBBBA\"}]"
+}

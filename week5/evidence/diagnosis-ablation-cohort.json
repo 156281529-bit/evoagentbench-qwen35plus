@@ -1,0 +1,142 @@
+{
+  "tasks": [
+    {
+      "id": "abc335_c",
+      "base": "week5-first19",
+      "probes": {
+        "A": {
+          "input": "7 3\n1 U\n1 R\n2 3\n",
+          "output": "1 0"
+        },
+        "B": {
+          "input": "5 3\n1 U\n1 L\n2 4\n",
+          "output": "2 0"
+        }
+      },
+      "held_sha": "f271247a5ded7f139670ad147070fc55ec8c0b24c0687484d019f7fd98920b73",
+      "data_sha": "bad680e2bcd59e385064badcf3a1375194fac6992a4458cb509940e7e510ee50",
+      "prompt_sha": "4f3f1aef13e75b88abf2650e12218114ed95a54177281722d2c6ccf10091f079",
+      "origin": "archive",
+      "source_sha": "9a5fb09b3a250982840d61c1bd86a8de0beeb3d4d413222c00498842ed54dab4"
+    },
+    {
+      "id": "abc335_c",
+      "base": "week5-first19",
+      "probes": {
+        "A": {
+          "input": "7 3\n1 U\n1 R\n2 3\n",
+          "output": "1 0"
+        },
+        "B": {
+          "input": "5 3\n1 U\n1 L\n2 4\n",
+          "output": "2 0"
+        }
+      },
+      "held_sha": "f271247a5ded7f139670ad147070fc55ec8c0b24c0687484d019f7fd98920b73",
+      "data_sha": "bad680e2bcd59e385064badcf3a1375194fac6992a4458cb509940e7e510ee50",
+      "prompt_sha": "4f3f1aef13e75b88abf2650e12218114ed95a54177281722d2c6ccf10091f079",
+      "origin": "fresh"
+    },
+    {
+      "id": "arc182_d",
+      "base": "week5-full-test",
+      "probes": {
+        "A": {
+          "input": "4 3\n2 0 1 0\n2 0 1 0\n",
+          "output": "0"
+        },
+        "B": {
+          "input": "2 3\n0 1\n1 0\n",
+          "output": "3"
+        }
+      },
+      "held_sha": "c437858a8412d274f757a36808ed62e128f4140728828984af5f668aa3194537",
+      "data_sha": "d3a846868b359d84185c12f4fa1bdfaeb633bf2965f517809e722ea70b42d856",
+      "prompt_sha": "a43e395bc9024b08db33c5a504f05d8657185ddaf5734e55066e778f0fe192dc",
+      "origin": "archive",
+      "source_sha": "03188cee5663adf2faeabfd236533071dbc7a1e95957df7d502c3ffda82df47b"
+    },
+    {
+      "id": "arc182_d",
+      "base": "week5-full-test",
+      "probes": {
+        "A": {
+          "input": "4 3\n2 0 1 0\n2 0 1 0\n",
+          "output": "0"
+        },
+        "B": {
+          "input": "2 3\n0 1\n1 0\n",
+          "output": "3"
+        }
+      },
+      "held_sha": "c437858a8412d274f757a36808ed62e128f4140728828984af5f668aa3194537",
+      "data_sha": "d3a846868b359d84185c12f4fa1bdfaeb633bf2965f517809e722ea70b42d856",
+      "prompt_sha": "a43e395bc9024b08db33c5a504f05d8657185ddaf5734e55066e778f0fe192dc",
+      "origin": "fresh"
+    },
+    {
+      "id": "abc309_d",
+      "base": "week5-diagnosis-ablation",
+      "probes": {
+        "A": {
+          "input": "4 4 6\n1 2\n2 3\n3 4\n5 6\n6 7\n7 8\n",
+          "output": "7"
+        },
+        "B": {
+          "input": "4 2 4\n1 2\n1 3\n1 4\n5 6\n",
+          "output": "3"
+        }
+      },
+      "held_sha": "4ef98309807363c2dcfaf9e1a580362d53fcbb1417ab574b672c7f3149865b0f",
+      "data_sha": "6fb446b4c50764f43e73dfbde2eb6584488eedc46c32f94fc2ea7dc209d2aa1a",
+      "prompt_sha": "cd5d9bc4a955d45683d1a947bc3dc29f6bd5029bd928bc02e1f1c49dd8a8963f",
+      "origin": "fresh"
+    },
+    {
+      "id": "abc333_d",
+      "base": "week5-diagnosis-ablation",
+      "probes": {
+        "A": {
+          "input": "5\n1 2\n2 3\n3 4\n4 5\n",
+          "output": "1"
+        },
+        "B": {
+          "input": "4\n1 2\n1 3\n1 4\n",
+          "output": "3"
+        }
+      },
+      "held_sha": "d609f00dbd8defc9d5e5a0d0d449904ff5481502555fe425f904bf1a6b35be7b",
+      "data_sha": "e6f3b7c25493c1e9d501bc0dd4dc7421d055bfbeddd39c9b662772512982a019",
+      "prompt_sha": "5e50c8335da8dd470ddbc1eaaa55dce97ec9717ba6e8875847d5191d2792ed7a",
+      "origin": "fresh"
+    },
+    {
+      "id": "abc353_c",
+      "base": "week5-diagnosis-ablation",
+      "probes": {
+        "A": {
+          "input": "4\n1 2 3 4\n",
+          "output": "30"
+        },
+        "B": {
+          "input": "4\n1 99999999 99999998 2\n",
+          "output": "200000000"
+        }
+      },
+      "held_sha": "ce6dbb7065b73fc680381888d4f648dc2e7df1432344a2d768b22e8ada38c32a",
+      "data_sha": "3159b3de1f5882e11793dfe987b8dee892de0768a1b5c1cd5e13838024ea9cf9",
+      "prompt_sha": "bfe31eb44adec735912cac6b9d40ec6d5c341d82852ee919dbc005159a7d0435",
+      "origin": "fresh"
+    }
+  ],
+  "model": "qwen3.5-plus",
+  "judge": {
+    "image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  },
+  "temperature": 0,
+  "max_output_tokens": 8200,
+  "rule": "Review when A is accepted and B fails. Also review off-route cases as a separately timed audit to measure missed benefit. Fit no thresholds after outcomes. All eligible drafts get all three repair arms. An abstaining reviewed arm uses the original AI note.",
+  "sample": "Five prospective Qwen drafts, one per fixed task; two additional archival failed drafts for calibration. Only formally failed executable drafts enter the ablation. Report fresh and archive separately and flag repeated task IDs.",
+  "design": "All drafts, Linux public replays and standalone AI notes frozen before user review. No heldout or official test details in prompts. Repair arms use one independent equal-budget call each, with identical prompt except diagnostic text. If reviewed text is identical, retain independent generations and report exact prompt identity. Selective outcome reuses reviewed arm on-route and AI arm off-route. Report operational time separately from audit time."
+}

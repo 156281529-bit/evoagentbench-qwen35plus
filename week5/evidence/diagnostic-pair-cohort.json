@@ -1,0 +1,316 @@
+{
+  "model": "qwen3.5-plus",
+  "max_tokens": 8200,
+  "temperature": 0,
+  "judge": {
+    "image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+    "revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+  },
+  "tasks": [
+    {
+      "id": "abc312_f",
+      "archive": "week5-second-revision",
+      "baseline": {
+        "task_id": "abc312_f",
+        "stage": "revision",
+        "status": "failed",
+        "passed": 0,
+        "groups_evaluated": 1,
+        "groups_available": 15,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "5ded5cfd9b9581f8d22f2ea07d62ce971fc68fb7dcf01ae77a21e8d6ce369da7",
+        "dataset_sha256": "e9eb7bcd17cd22c059bbb0e6532c001b85e3b8eacf8fb34a458b43a53ae63f36",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "container_wall_ms": 1365
+      },
+      "partial_repair": "Remove opener capacity from the score but still prefer every accessible locked can.",
+      "examples": {
+        "A": {
+          "input": "7 2\n2 6\n0 2\n2 5\n0 3\n0 7\n2 3\n2 7\n",
+          "output": "10",
+          "partial": "10",
+          "original": "14"
+        },
+        "B": {
+          "input": "8 4\n2 9\n1 9\n1 3\n2 4\n1 2\n1 7\n0 9\n1 9\n",
+          "output": "27",
+          "partial": "25",
+          "original": "34"
+        }
+      },
+      "original_replays": {
+        "A": {
+          "observed_output": "14\n",
+          "observed_error": "Wrong answer at output_line_idx=0: 14 != 10",
+          "observed_exception": null,
+          "task_id": "abc312_f",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 1,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "5ded5cfd9b9581f8d22f2ea07d62ce971fc68fb7dcf01ae77a21e8d6ce369da7",
+          "dataset_sha256": "6797b0f0beb09fafaf54c70dec322a8fde3d5dd4f08431b37b33042d3ae41529",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        },
+        "B": {
+          "observed_output": "34\n",
+          "observed_error": "Wrong answer at output_line_idx=0: 34 != 27",
+          "observed_exception": null,
+          "task_id": "abc312_f",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 1,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "5ded5cfd9b9581f8d22f2ea07d62ce971fc68fb7dcf01ae77a21e8d6ce369da7",
+          "dataset_sha256": "6ee51df240001911045f77d1e4dafb697327998da597b439d287503fa236e12a",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        }
+      },
+      "held_count": 20,
+      "held_sha256": "8695e7d736a68486c61f4595e7ed4311cc35f914382c580fecbe2addfa67fac3",
+      "prompt_sha256": "57d088aa058a82e791415c6479a9fa62548fef17392d64a5eb2a10e950c1302c"
+    },
+    {
+      "id": "abc320_c",
+      "archive": "week5-first19",
+      "baseline": {
+        "task_id": "abc320_c",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 1,
+        "groups_evaluated": 2,
+        "groups_available": 15,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "c239c0501f3ac7fd76bf815a505cd046b96e6ec3427373c86a2d9d44519eaaf8",
+        "dataset_sha256": "f6466fdf5e55c126d716928100106f1521eb7d8e723f6ced2090b211a576f18b",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "partial_repair": "Prevent simultaneous stops but use only the first occurrence on each reel.",
+      "examples": {
+        "B": {
+          "input": "4\n1212\n1202\n2222\n",
+          "output": "3",
+          "partial": "5",
+          "original": "1"
+        },
+        "A": {
+          "input": "2\n02\n22\n22\n",
+          "output": "2",
+          "partial": "2",
+          "original": "1"
+        }
+      },
+      "original_replays": {
+        "A": {
+          "observed_output": "1\n",
+          "observed_error": "Wrong answer at output_line_idx=0: 1 != 2",
+          "observed_exception": null,
+          "task_id": "abc320_c",
+          "stage": "baseline",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 1,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "c239c0501f3ac7fd76bf815a505cd046b96e6ec3427373c86a2d9d44519eaaf8",
+          "dataset_sha256": "5402053ba04f0641222adfa60fa23c28b50f178fbd96f81211b06edda7d4b4e2",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        },
+        "B": {
+          "observed_output": "1\n",
+          "observed_error": "Wrong answer at output_line_idx=0: 1 != 3",
+          "observed_exception": null,
+          "task_id": "abc320_c",
+          "stage": "baseline",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 1,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "c239c0501f3ac7fd76bf815a505cd046b96e6ec3427373c86a2d9d44519eaaf8",
+          "dataset_sha256": "654381d1a461d2c5660e626edfb39f6662d9a99478667b3660c572f381b555a8",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        }
+      },
+      "held_count": 20,
+      "held_sha256": "d5773efa2cbd60078d75b2812d92ecce29d35553d069b17152b57b746aff1b56",
+      "prompt_sha256": "6e428ade271fb92917f40f84f2bf5359820927b99d6be23f760c1c2d51a702ac"
+    },
+    {
+      "id": "abc388_g",
+      "archive": "week5-second-revision",
+      "baseline": {
+        "task_id": "abc388_g",
+        "stage": "revision",
+        "status": "failed",
+        "passed": 0,
+        "groups_evaluated": 1,
+        "groups_available": 42,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "1bbeefe2a5278afb47b103283096cf8ddf2eeb0369aaf926f30da0c2023f6cf9",
+        "dataset_sha256": "f690a945b6c8c974dd48bbf8f137e4cb24d6dd4817f1513307b7f2a67d68f999",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "container_wall_ms": 825
+      },
+      "partial_repair": "Use query-local sorted pairs but test only the first and last pair.",
+      "examples": {
+        "A": {
+          "input": "11\n2 5 6 6 6 7 13 13 15 16 16\n1\n3 8\n",
+          "output": "2",
+          "partial": "2",
+          "original": "3"
+        },
+        "B": {
+          "input": "13\n1 2 2 3 5 6 6 8 8 9 11 12 13\n1\n3 12\n",
+          "output": "4",
+          "partial": "5",
+          "original": "5"
+        }
+      },
+      "original_replays": {
+        "A": {
+          "observed_output": "3\n",
+          "observed_error": "Wrong answer at output_line_idx=0: 3 != 2",
+          "observed_exception": null,
+          "task_id": "abc388_g",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 1,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "1bbeefe2a5278afb47b103283096cf8ddf2eeb0369aaf926f30da0c2023f6cf9",
+          "dataset_sha256": "faffe1fc7d63dceeaf1ccce68edbf72cff68969b6c4e165c22828f780f17c50e",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        },
+        "B": {
+          "observed_output": "5\n",
+          "observed_error": "Wrong answer at output_line_idx=0: 5 != 4",
+          "observed_exception": null,
+          "task_id": "abc388_g",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 1,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "1bbeefe2a5278afb47b103283096cf8ddf2eeb0369aaf926f30da0c2023f6cf9",
+          "dataset_sha256": "7e81f42bee26c50f635aa91935e6804c1af2460b0fbaa9609ab137a7024f952e",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        }
+      },
+      "held_count": 20,
+      "held_sha256": "19802964794ad4d1a435cdf1403237cab5f5efd56599d2c05d25b896a7676761",
+      "prompt_sha256": "ea02359a7af2470d27d8529801b95d9aae94d59df1ee3faa6e7d602b9a169041"
+    },
+    {
+      "id": "abc390_f",
+      "archive": "week5-first19",
+      "baseline": {
+        "task_id": "abc390_f",
+        "stage": "baseline",
+        "status": "failed",
+        "passed": 2,
+        "groups_evaluated": 3,
+        "groups_available": 43,
+        "error_code": -2,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "candidate_sha256": "31fabc1ea47295576582306cfb4518721234d28ecb8485b48d99d164ea0aa8bd",
+        "dataset_sha256": "a837f17ce285d674ea2dbc3743aee6abcc80e8e4762dabed0304b564d363fa75",
+        "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+        "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+      },
+      "partial_repair": "Require an actual lower adjacent value but approximate the upper value by its first-to-last span.",
+      "examples": {
+        "A": {
+          "input": "3\n2 3 2\n",
+          "output": "6",
+          "partial": "6",
+          "original": "5"
+        },
+        "B": {
+          "input": "8\n3 2 1 1 3 3 2 2\n",
+          "output": "40",
+          "partial": "30",
+          "original": "20"
+        }
+      },
+      "original_replays": {
+        "A": {
+          "observed_output": "5\n",
+          "observed_error": "Wrong answer at output_line_idx=0: 5 != 6",
+          "observed_exception": null,
+          "task_id": "abc390_f",
+          "stage": "baseline",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 1,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "31fabc1ea47295576582306cfb4518721234d28ecb8485b48d99d164ea0aa8bd",
+          "dataset_sha256": "87747071e502b9ea37e131d35dc78bc43cd3bcaf4dc219360618e8d7562d4f37",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        },
+        "B": {
+          "observed_output": "20\n",
+          "observed_error": "Wrong answer at output_line_idx=0: 20 != 40",
+          "observed_exception": null,
+          "task_id": "abc390_f",
+          "stage": "baseline",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 1,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "31fabc1ea47295576582306cfb4518721234d28ecb8485b48d99d164ea0aa8bd",
+          "dataset_sha256": "dd2517a9f7e445e6853394e748429f96087ecda6695bae4a2236cc0fb8c7eaee",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        }
+      },
+      "held_count": 20,
+      "held_sha256": "df85645aed57632374e6b38da48e8727754a3c5347442b82d7a5229737f368d5",
+      "prompt_sha256": "7c7080f652e92d5f2cf67bde14157cbb788f37948f0954d2b19ad20e625b03de"
+    }
+  ],
+  "selection": "Purposive archival pilot; two earlier second-revision failures and two additional first19 failures. No fresh baseline generation.",
+  "policy": "Use A by default. Supply B only if the original fails both in Linux and a specified incomplete repair passes A and fails B. The incomplete repair is never shown to the model.",
+  "endpoint": "Paired official Linux acceptance on all four tasks. Secondary outcome: full pass on 20 disjoint small holdouts per task. One independent model request per arm and task. Withhold all evaluation until all candidates are frozen. No formal verdict used to choose a candidate."
+}

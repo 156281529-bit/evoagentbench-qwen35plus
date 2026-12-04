@@ -1,0 +1,379 @@
+{
+  "cohort_sha256": "74b68fccb7ca18938b0bc11902b0872effbe4f9e06db23e045d02422d0e8f854",
+  "tasks": [
+    {
+      "id": "abc312_f",
+      "one": {
+        "state": "generated",
+        "prompt_sha256": "2d6977307fb9150bf195efc7d500b48fef57cdd1d7a46a12c6993d0834272e5f",
+        "candidate_sha256": "50070a8e9e65a42a679df9dc775ac92a924ccef04dba95fa6f79d09fc9fc6073",
+        "usage": {
+          "prompt_tokens": 2594,
+          "total_tokens": 3672,
+          "completion_tokens": 1078
+        },
+        "held": {
+          "task_id": "abc312_f",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 20,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "50070a8e9e65a42a679df9dc775ac92a924ccef04dba95fa6f79d09fc9fc6073",
+          "dataset_sha256": "8695e7d736a68486c61f4595e7ed4311cc35f914382c580fecbe2addfa67fac3",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        },
+        "official": {
+          "task_id": "abc312_f",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 15,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "50070a8e9e65a42a679df9dc775ac92a924ccef04dba95fa6f79d09fc9fc6073",
+          "dataset_sha256": "e9eb7bcd17cd22c059bbb0e6532c001b85e3b8eacf8fb34a458b43a53ae63f36",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        }
+      },
+      "two": {
+        "state": "generated",
+        "prompt_sha256": "185ee9e2e80f8d82de6cea86a9c569699800faae768086db043acd6447a68588",
+        "candidate_sha256": "b0913c55fbcc0e51f1b62b99e8870a078f08df669b95d8500f432e1b8a55275d",
+        "usage": {
+          "prompt_tokens": 2666,
+          "total_tokens": 3623,
+          "completion_tokens": 957
+        },
+        "held": {
+          "task_id": "abc312_f",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 20,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "b0913c55fbcc0e51f1b62b99e8870a078f08df669b95d8500f432e1b8a55275d",
+          "dataset_sha256": "8695e7d736a68486c61f4595e7ed4311cc35f914382c580fecbe2addfa67fac3",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        },
+        "official": {
+          "task_id": "abc312_f",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 15,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "b0913c55fbcc0e51f1b62b99e8870a078f08df669b95d8500f432e1b8a55275d",
+          "dataset_sha256": "e9eb7bcd17cd22c059bbb0e6532c001b85e3b8eacf8fb34a458b43a53ae63f36",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        }
+      }
+    },
+    {
+      "id": "abc320_c",
+      "two": {
+        "state": "generated",
+        "prompt_sha256": "96112365b8644c8eb73fb9afb609f8085138468204aa8627ee061d9a4234e878",
+        "candidate_sha256": "f1208bc0d4f88a45483049c51f69835740a34654bdae1dde566628af4f55b452",
+        "usage": {
+          "prompt_tokens": 1560,
+          "total_tokens": 2454,
+          "completion_tokens": 894
+        },
+        "held": {
+          "task_id": "abc320_c",
+          "stage": "revision",
+          "status": "accepted",
+          "passed": 20,
+          "groups_evaluated": 20,
+          "groups_available": 20,
+          "error_code": null,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "f1208bc0d4f88a45483049c51f69835740a34654bdae1dde566628af4f55b452",
+          "dataset_sha256": "d5773efa2cbd60078d75b2812d92ecce29d35553d069b17152b57b746aff1b56",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        },
+        "official": {
+          "task_id": "abc320_c",
+          "stage": "revision",
+          "status": "accepted",
+          "passed": 15,
+          "groups_evaluated": 15,
+          "groups_available": 15,
+          "error_code": null,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "f1208bc0d4f88a45483049c51f69835740a34654bdae1dde566628af4f55b452",
+          "dataset_sha256": "f6466fdf5e55c126d716928100106f1521eb7d8e723f6ced2090b211a576f18b",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        }
+      },
+      "one": {
+        "state": "generated",
+        "prompt_sha256": "d2d95fd91fbbf72ce594c4f5d24b675c551795ffd8343acec0f9174920a425bd",
+        "candidate_sha256": "c2b2578bf2d4cd4f05f0b8936f6410781b5e1ef55dd460a231355373f7209e40",
+        "usage": {
+          "prompt_tokens": 1515,
+          "total_tokens": 2357,
+          "completion_tokens": 842
+        },
+        "held": {
+          "task_id": "abc320_c",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 1,
+          "groups_evaluated": 2,
+          "groups_available": 20,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "c2b2578bf2d4cd4f05f0b8936f6410781b5e1ef55dd460a231355373f7209e40",
+          "dataset_sha256": "d5773efa2cbd60078d75b2812d92ecce29d35553d069b17152b57b746aff1b56",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        },
+        "official": {
+          "task_id": "abc320_c",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 1,
+          "groups_evaluated": 2,
+          "groups_available": 15,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "c2b2578bf2d4cd4f05f0b8936f6410781b5e1ef55dd460a231355373f7209e40",
+          "dataset_sha256": "f6466fdf5e55c126d716928100106f1521eb7d8e723f6ced2090b211a576f18b",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        }
+      }
+    },
+    {
+      "id": "abc388_g",
+      "one": {
+        "state": "generated",
+        "prompt_sha256": "c955bf3c69c9e99acae3d9beb9921e47a1b50e1a108b2a602af0eadab2cf4186",
+        "candidate_sha256": "ebf3e0a4517a395cd7a7949f58242c18e47d436701fee9fe36b638d296c4d3ae",
+        "usage": {
+          "prompt_tokens": 9508,
+          "total_tokens": 10627,
+          "completion_tokens": 1119
+        },
+        "held": {
+          "task_id": "abc388_g",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 1,
+          "groups_evaluated": 2,
+          "groups_available": 20,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "ebf3e0a4517a395cd7a7949f58242c18e47d436701fee9fe36b638d296c4d3ae",
+          "dataset_sha256": "19802964794ad4d1a435cdf1403237cab5f5efd56599d2c05d25b896a7676761",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        },
+        "official": {
+          "task_id": "abc388_g",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 42,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "ebf3e0a4517a395cd7a7949f58242c18e47d436701fee9fe36b638d296c4d3ae",
+          "dataset_sha256": "f690a945b6c8c974dd48bbf8f137e4cb24d6dd4817f1513307b7f2a67d68f999",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        }
+      },
+      "two": {
+        "state": "generated",
+        "prompt_sha256": "00927d2c503a656438275e00878e6b5b24364e0d2040551e4655e3539e4a15f4",
+        "candidate_sha256": "1af5f899e266c29537b59ba09e1dec32add98d5a691134fb1d9d0a7b777e612c",
+        "usage": {
+          "prompt_tokens": 9582,
+          "total_tokens": 10742,
+          "completion_tokens": 1160
+        },
+        "held": {
+          "task_id": "abc388_g",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 1,
+          "groups_evaluated": 2,
+          "groups_available": 20,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "1af5f899e266c29537b59ba09e1dec32add98d5a691134fb1d9d0a7b777e612c",
+          "dataset_sha256": "19802964794ad4d1a435cdf1403237cab5f5efd56599d2c05d25b896a7676761",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        },
+        "official": {
+          "task_id": "abc388_g",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 0,
+          "groups_evaluated": 1,
+          "groups_available": 42,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "1af5f899e266c29537b59ba09e1dec32add98d5a691134fb1d9d0a7b777e612c",
+          "dataset_sha256": "f690a945b6c8c974dd48bbf8f137e4cb24d6dd4817f1513307b7f2a67d68f999",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        }
+      }
+    },
+    {
+      "id": "abc390_f",
+      "two": {
+        "state": "generated",
+        "prompt_sha256": "ae35701f120ded68025d5782d8e318383354792744d3634ed292cafdae01517e",
+        "candidate_sha256": "efc7a63a895b87c11137192af94b2b43e714be0702540e0d15604dedfaddbd56",
+        "usage": {
+          "prompt_tokens": 1789,
+          "total_tokens": 3924,
+          "completion_tokens": 2135
+        },
+        "held": {
+          "task_id": "abc390_f",
+          "stage": "revision",
+          "status": "accepted",
+          "passed": 20,
+          "groups_evaluated": 20,
+          "groups_available": 20,
+          "error_code": null,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "efc7a63a895b87c11137192af94b2b43e714be0702540e0d15604dedfaddbd56",
+          "dataset_sha256": "df85645aed57632374e6b38da48e8727754a3c5347442b82d7a5229737f368d5",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        },
+        "official": {
+          "task_id": "abc390_f",
+          "stage": "revision",
+          "status": "accepted",
+          "passed": 43,
+          "groups_evaluated": 43,
+          "groups_available": 43,
+          "error_code": null,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "efc7a63a895b87c11137192af94b2b43e714be0702540e0d15604dedfaddbd56",
+          "dataset_sha256": "a837f17ce285d674ea2dbc3743aee6abcc80e8e4762dabed0304b564d363fa75",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        }
+      },
+      "one": {
+        "state": "generated",
+        "prompt_sha256": "5b502a916f8f27662d5c559d136407be8bc54b26187718a2870fe8edc1d84d31",
+        "candidate_sha256": "dfbe847674afb98804913be5041188952396c4e87c863d84ac037f38a9922d3c",
+        "usage": {
+          "prompt_tokens": 1739,
+          "total_tokens": 3088,
+          "completion_tokens": 1349
+        },
+        "held": {
+          "task_id": "abc390_f",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 3,
+          "groups_evaluated": 4,
+          "groups_available": 20,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "dfbe847674afb98804913be5041188952396c4e87c863d84ac037f38a9922d3c",
+          "dataset_sha256": "df85645aed57632374e6b38da48e8727754a3c5347442b82d7a5229737f368d5",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        },
+        "official": {
+          "task_id": "abc390_f",
+          "stage": "revision",
+          "status": "failed",
+          "passed": 2,
+          "groups_evaluated": 3,
+          "groups_available": 43,
+          "error_code": -2,
+          "judge_platform": "Linux",
+          "judge_python": "3.12.16",
+          "candidate_sha256": "dfbe847674afb98804913be5041188952396c4e87c863d84ac037f38a9922d3c",
+          "dataset_sha256": "a837f17ce285d674ea2dbc3743aee6abcc80e8e4762dabed0304b564d363fa75",
+          "judge_image_id": "sha256:3ad394053adde58380477fb4d8dac6329b4559fd28c3af96fe77ae83a630919b",
+          "judge_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "one": {
+        "held": {
+          "decided": 4,
+          "accepted": 0
+        },
+        "official": {
+          "decided": 4,
+          "accepted": 0
+        }
+      },
+      "two": {
+        "held": {
+          "decided": 4,
+          "accepted": 2
+        },
+        "official": {
+          "decided": 4,
+          "accepted": 2
+        }
+      }
+    },
+    "official_pairs_one_then_two": {
+      "abc312_f": [
+        "failed",
+        "failed"
+      ],
+      "abc320_c": [
+        "failed",
+        "accepted"
+      ],
+      "abc388_g": [
+        "failed",
+        "failed"
+      ],
+      "abc390_f": [
+        "failed",
+        "accepted"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "question_id": "abc386_c",
+  "metadata": "{}",
+  "private_test_cases": "[]",
+  "public_test_cases": "[{\"input\": \"1\\nbc\\nbcb\\n\", \"output\": \"Yes\"}, {\"input\": \"1\\nccaabaac\\nccacabaac\\n\", \"output\": \"Yes\"}, {\"input\": \"1\\ncbbbc\\ncbbbcc\\n\", \"output\": \"Yes\"}, {\"input\": \"1\\nbcbcbab\\nbcbcbaba\\n\", \"output\": \"Yes\"}, {\"input\": \"1\\nca\\ncca\\n\", \"output\": \"Yes\"}, {\"input\": \"1\\nabbaabc\\ncc\\n\", \"output\": \"No\"}, {\"input\": \"1\\nabc\\nbac\\n\", \"output\": \"No\"}, {\"input\": \"1\\nabbbcccb\\nabbbccccb\\n\", \"output\": \"Yes\"}, {\"input\": \"1\\nbaabcb\\nabaac\\n\", \"output\": \"No\"}, {\"input\": \"1\\nacac\\nabbcb\\n\", \"output\": \"No\"}, {\"input\": \"1\\nba\\nbaabaca\\n\", \"output\": \"No\"}, {\"input\": \"1\\ncaacbbb\\ncabab\\n\", \"output\": \"No\"}, {\"input\": \"1\\nbccacb\\nbcacacb\\n\", \"output\": \"Yes\"}, {\"input\": \"1\\ncaaab\\ncaaaa\\n\", \"output\": \"Yes\"}, {\"input\": \"1\\ncb\\ncbc\\n\", \"output\": \"Yes\"}, {\"input\": \"1\\ncacc\\ncaac\\n\", \"output\": \"Yes\"}, {\"input\": \"1\\nccaabbc\\nccaaabc\\n\", \"output\": \"Yes\"}, {\"input\": \"1\\naac\\nacc\\n\", \"output\": \"Yes\"}, {\"input\": \"1\\ncba\\nabcaa\\n\", \"output\": \"No\"}, {\"input\": \"1\\nbba\\ncba\\n\", \"output\": \"Yes\"}]"
+}

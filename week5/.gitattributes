@@ -4,3 +4,10 @@ evidence/counterexample-formal-repairs.json -text
 evidence/gated-reference-results.json -text
 evidence/selective-repair-results.json -text
 evidence/second-revision-*.json -text
+evidence/diagnostic-pair-*.json -text
+evidence/replay-gate-*.json -text
+evidence/human-diagnosis-*.json -text
+evidence/diagnosis-ablation-*.json -text
+evidence/tournament-trace-results.json -text
+evidence/holdouts/**/*.json -text
+candidates/final/**/*.py -text
